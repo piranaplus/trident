@@ -1,0 +1,1413 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#04141f">
+<meta name="description" content="ترايدنت — منصة البحارة: فرص وتصاريح، شحن بحري وبري وجوي، وشهادات بتنبيه قبل الانتهاء">
+<title>ترايدنت | TRIDENT — منصة البحارة</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a2b47'/%3E%3Cpath d='M12 40h40l-6 8H18z' fill='%23d9a441'/%3E%3Cpath d='M30 14h4v22h-4z' fill='%23fff'/%3E%3Cpath d='M34 18l12 16H34z' fill='%23fff' opacity='.9'/%3E%3C/svg%3E">
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{font-family:Tahoma,"Segoe UI",Arial,sans-serif;background:#eef2f7;color:#12263a;font-size:15px;line-height:1.55;-webkit-text-size-adjust:100%;overflow-x:hidden}
+html[dir=ltr] body{font-family:"Segoe UI",Tahoma,Arial,sans-serif}
+a{color:#1a6b86;text-decoration:none}
+.hdr{background:#0a2b47;background:-webkit-linear-gradient(top left,#04141f,#0b2f42 55%,#12566e);background:linear-gradient(135deg,#04141f,#0b2f42 55%,#12566e);color:#fff;padding:18px 14px 44px;position:relative;overflow:hidden}
+.hdr .wave{position:absolute;left:0;right:0;bottom:-2px;width:100%;height:38px;display:block}
+.hdr-in{display:-webkit-box;display:flex;-webkit-box-align:center;align-items:center;position:relative;z-index:2}
+.logo{width:48px;height:48px;border-radius:13px;background:#fff;padding:2px;-webkit-flex:none;flex:none;box-shadow:0 2px 10px rgba(0,0,0,.3)}
+.logo svg{display:block;width:100%;height:100%}
+.brand{-webkit-box-flex:1;flex:1;padding:0 10px;min-width:0}
+.brand b{display:block;font-size:17.5px;letter-spacing:.2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.brand span{display:block;font-size:10.5px;opacity:.82;letter-spacing:.3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lang{background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.4);color:#fff;border-radius:20px;padding:6px 13px;font-size:12px;font-family:inherit;font-weight:bold}
+.wrap{padding:0 12px 100px;max-width:660px;margin:0 auto;position:relative}
+.hero{margin-top:-30px;background:#0b2f42;background:-webkit-linear-gradient(top left,#0b2f42,#17657f);background:linear-gradient(135deg,#0b2f42,#17657f);color:#fff;border-radius:16px;padding:16px;box-shadow:0 6px 18px rgba(10,43,71,.28);position:relative;overflow:hidden}
+.hero h1{margin:0 0 4px;font-size:18px}
+.hero p{margin:0;font-size:12.5px;opacity:.9}
+.hero .bar{height:8px;border-radius:8px;background:rgba(255,255,255,.22);margin:12px 0 6px;overflow:hidden}
+.hero .bar i{display:block;height:100%;background:#d9a441;background:-webkit-linear-gradient(left,#d9a441,#f0c674);background:linear-gradient(90deg,#d9a441,#f0c674);border-radius:8px}
+.hero .pct{font-size:11.5px;opacity:.9}
+.sec{margin:18px 0 6px;display:-webkit-box;display:flex;-webkit-box-align:center;align-items:center;justify-content:space-between}
+.sec h2{margin:0;font-size:15px;color:#0b2f42}
+.sec a,.sec span.more{font-size:12px;color:#5b7086}
+.card{background:#fff;border-radius:14px;padding:14px;margin:10px 0;box-shadow:0 1px 3px rgba(16,40,64,.09);border:1px solid #e7edf4}
+.card.tight{padding:11px 13px}
+.card h3{margin:0 0 4px;font-size:15px;color:#12263a}
+.card p{margin:0;font-size:13px;color:#5b7086}
+.row{display:-webkit-box;display:flex;-webkit-box-align:center;align-items:center}
+.grow{-webkit-box-flex:1;flex:1;min-width:0}
+.muted{color:#6b7f93;font-size:12.5px}
+.btn{display:block;width:100%;padding:13px;border-radius:12px;border:0;background:#0b2f42;color:#fff;font-size:15px;font-weight:bold;font-family:inherit;margin-top:10px;cursor:pointer}
+.btn:active{opacity:.85}
+.btn.gold{background:#c9973a;background:-webkit-linear-gradient(left,#d9a441,#b8862f);background:linear-gradient(90deg,#d9a441,#b8862f);color:#1a1200}
+.btn.ghost{background:#fff;color:#0b2f42;border:1.5px solid #c8d5e2}
+.btn.sm{padding:9px 12px;font-size:13px;width:auto;display:inline-block;margin:6px 0 0}
+.btn.danger{background:#fff;color:#b3261e;border:1.5px solid #f0c4c0}
+.grid{display:-webkit-box;display:flex;-webkit-flex-wrap:wrap;flex-wrap:wrap;margin:0 -5px}
+.grid > *{width:50%;padding:0 5px}
+.qc{background:#fff;border-radius:14px;padding:13px 12px;margin:5px 0;box-shadow:0 1px 3px rgba(16,40,64,.09);border:1px solid #e7edf4;min-height:96px}
+.qc .ic{width:36px;height:36px;border-radius:10px;background:#eaf2f8;color:#1a6b86;display:-webkit-box;display:flex;-webkit-box-align:center;align-items:center;justify-content:center;margin-bottom:8px}
+.qc b{display:block;font-size:13.5px;color:#12263a;line-height:1.35}
+.qc span{display:block;font-size:11px;color:#7b8a9b;margin-top:3px}
+.pill{display:inline-block;padding:3px 9px;border-radius:20px;font-size:11px;font-weight:bold;white-space:nowrap}
+.pill.red{background:#fde9e7;color:#b3261e}
+.pill.amber{background:#fff3df;color:#9a5b00}
+.pill.yellow{background:#fdf7dc;color:#7a6200}
+.pill.green{background:#e3f6ec;color:#12734a}
+.pill.blue{background:#e6f0f7;color:#1a6b86}
+.pill.gray{background:#eef2f6;color:#5b7086}
+.field{margin:11px 0}
+.field > label{display:block;font-size:12.5px;color:#3d566e;margin-bottom:5px;font-weight:bold}
+input,select,textarea{width:100%;padding:11px;border:1.5px solid #d3dde8;border-radius:10px;font-size:15px;font-family:inherit;background:#fbfdff;color:#12263a;outline:none}
+input:focus,select:focus,textarea:focus{border-color:#17657f;background:#fff}
+textarea{min-height:80px;resize:vertical}
+.hint{font-size:11.5px;color:#8697a8;margin-top:4px}
+.tabs{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid #dbe3ec;display:-webkit-box;display:flex;z-index:40;box-shadow:0 -2px 10px rgba(16,40,64,.06);padding-bottom:4px}
+.tab{-webkit-box-flex:1;flex:1;padding:8px 0 8px;text-align:center;font-size:10.5px;color:#7b8a9b;background:none;border:0;font-family:inherit;cursor:pointer;line-height:1.2}
+.tab svg{display:block;margin:0 auto 3px;width:23px;height:23px}
+.tab.on{color:#0b2f42;font-weight:bold}
+.tab.on svg{color:#b8862f}
+.fab{position:fixed;bottom:70px;left:14px;width:54px;height:54px;border-radius:50%;border:0;background:#c9973a;background:-webkit-linear-gradient(top left,#f0c674,#b8862f);background:linear-gradient(135deg,#f0c674,#b8862f);color:#12263a;box-shadow:0 6px 16px rgba(184,134,47,.45);z-index:45;cursor:pointer;display:-webkit-box;display:flex;-webkit-box-align:center;align-items:center;justify-content:center}
+html[dir=ltr] .fab{left:auto;right:14px}
+.sheet{position:fixed;top:0;left:0;right:0;bottom:0;background:#f4f7fa;z-index:60;display:none;-webkit-box-orient:vertical;-webkit-box-direction:normal;-webkit-flex-direction:column;flex-direction:column}
+.sheet.open{display:-webkit-box;display:flex}
+.sheet-hd{background:#0a2b47;background:-webkit-linear-gradient(left,#04141f,#0b2f42);background:linear-gradient(90deg,#04141f,#0b2f42);color:#fff;padding:12px 14px;display:-webkit-box;display:flex;-webkit-box-align:center;align-items:center}
+.sheet-hd b{font-size:15px;display:block}
+.sheet-hd small{font-size:11px;opacity:.75;display:block}
+.x{background:rgba(255,255,255,.15);border:0;color:#fff;border-radius:50%;width:34px;height:34px;font-size:20px;line-height:1;font-family:inherit;cursor:pointer;-webkit-flex:none;flex:none}
+.msgs{-webkit-box-flex:1;flex:1;overflow-y:auto;padding:12px;padding-bottom:4px;-webkit-overflow-scrolling:touch}
+.msg{max-width:86%;padding:10px 12px;border-radius:14px;margin:7px 0;font-size:13.5px;line-height:1.6;white-space:pre-wrap;word-wrap:break-word}
+.msg.bot{background:#fff;border:1px solid #e2eaf2;border-bottom-left-radius:4px;color:#12263a}
+html[dir=ltr] .msg.bot{border-bottom-left-radius:14px;border-bottom-right-radius:4px}
+.msg.me{background:#1a6b86;color:#fff;margin-right:auto;border-bottom-right-radius:4px}
+.chips{padding:0 12px 8px;display:-webkit-box;display:flex;-webkit-flex-wrap:wrap;flex-wrap:wrap}
+.chip{background:#fff;border:1px solid #cfdde9;color:#1a6b86;border-radius:20px;padding:7px 11px;font-size:12px;margin:0 0 6px 6px;font-family:inherit;cursor:pointer}
+.chat-in{display:-webkit-box;display:flex;padding:10px 12px 14px;background:#fff;border-top:1px solid #e2eaf2}
+.chat-in input{-webkit-box-flex:1;flex:1;border-radius:22px;padding:11px 14px;margin:0 8px}
+.chat-in button{background:#0b2f42;color:#fff;border:0;border-radius:22px;padding:0 16px;font-size:14px;font-weight:bold;font-family:inherit;cursor:pointer}
+.list{list-style:none;margin:0;padding:0}
+.list li{padding:11px 0;border-bottom:1px solid #eef2f6}
+.list li:last-child{border-bottom:0}
+.empty{text-align:center;color:#8697a8;font-size:13px;padding:22px 10px}
+.note{background:#fff8e8;border:1px solid #f0dfb5;border-radius:12px;padding:11px 13px;font-size:12.5px;color:#7a5b12;margin:10px 0}
+.note.blue{background:#eaf2f8;border-color:#cfe0ec;color:#0d4d6d}
+.alertbox{border-radius:14px;padding:13px;margin:10px 0;border:1px solid #f3d0cb;background:#fff}
+.alertbox .t{font-size:13.5px;font-weight:bold;color:#b3261e}
+.news{display:-webkit-box;display:flex;margin:10px 0;background:#fff;border-radius:13px;border:1px solid #e7edf4;overflow:hidden;box-shadow:0 1px 3px rgba(16,40,64,.07)}
+.news .src{width:6px;-webkit-flex:none;flex:none;background:#17657f}
+.news .b{padding:11px 13px;-webkit-box-flex:1;flex:1;min-width:0}
+.news b{display:block;font-size:13.5px;line-height:1.45;color:#12263a;font-weight:bold}
+.news small{display:block;font-size:11px;color:#8697a8;margin-top:4px}
+.stat{text-align:center;padding:9px 4px}
+.stat b{display:block;font-size:19px;color:#0b2f42;line-height:1.2}
+.stat span{font-size:11px;color:#7b8a9b}
+.hr{height:1px;background:#eef2f6;margin:12px 0}
+.badge{display:inline-block;background:#d9a441;color:#231700;font-size:10px;font-weight:bold;border-radius:5px;padding:2px 6px;vertical-align:middle}
+.foot{text-align:center;font-size:11px;color:#9aa9b8;padding:18px 10px 6px;line-height:1.7}
+.tabsr{display:-webkit-box;display:flex;background:#e9eff5;border-radius:10px;padding:3px;margin:6px 0 12px}
+.tabsr button{-webkit-box-flex:1;flex:1;border:0;background:none;padding:9px 6px;font-size:12.5px;font-family:inherit;border-radius:8px;color:#5b7086;cursor:pointer}
+.tabsr button.on{background:#fff;color:#0b2f42;font-weight:bold;box-shadow:0 1px 3px rgba(16,40,64,.12)}
+.tag{display:inline-block;background:#eef2f6;color:#5b7086;border-radius:6px;padding:2px 7px;font-size:11px;margin:3px 3px 0 0}
+.thumb{height:112px;background:#eef2f6;border:1px solid #e2eaf2;border-radius:10px;display:-webkit-box;display:flex;-webkit-box-align:center;align-items:center;justify-content:center;font-size:11px;color:#8697a8;overflow:hidden;margin-bottom:5px;text-align:center}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+@media print{.tabs,.fab,.hdr .lang,.no-print{display:none!important}.hdr{padding-bottom:14px}.hero{margin-top:10px}.wrap{padding-bottom:0}}
+</style>
+</head>
+<body>
+<div class="hdr">
+  <div class="hdr-in">
+    <div class="logo">
+      <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+        <rect width="64" height="64" rx="12" fill="#04141f"/>
+        <path d="M32 8v44" stroke="#d9a441" stroke-width="4" stroke-linecap="round"/>
+        <path d="M18 18v12a14 14 0 0 0 28 0V18" stroke="#e8eef4" stroke-width="3.4" fill="none" stroke-linecap="round"/>
+        <path d="M18 18h-6M32 12v6M50 18h6" stroke="#e8eef4" stroke-width="3.4" stroke-linecap="round"/>
+        <path d="M22 46h20" stroke="#d9a441" stroke-width="4" stroke-linecap="round"/>
+        <path d="M32 54v-8" stroke="#d9a441" stroke-width="4" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <div class="brand">
+      <b id="brandName">ترايدنت</b>
+      <span id="brandSub">Trident Shipping Lines · أبلكيشن البحارة</span>
+    </div>
+    <button class="lang" id="langBtn" type="button">EN</button>
+  </div>
+  <svg class="wave" viewBox="0 0 400 40" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M0 22c40-14 80 10 120 4s80-22 120-16 80 22 120 16 40-4 40-4v18H0z" fill="#eef2f7"/>
+  </svg>
+</div>
+
+<main class="wrap" id="main"></main>
+
+<nav class="tabs" id="tabs">
+  <button class="tab" type="button" data-page="home"><span class="i"></span><span class="l">الرئيسية</span></button>
+  <button class="tab" type="button" data-page="news"><span class="i"></span><span class="l">النشرة</span></button>
+  <button class="tab" type="button" data-page="services"><span class="i"></span><span class="l">خدمات</span></button>
+  <button class="tab" type="button" data-page="certs"><span class="i"></span><span class="l">شهاداتي</span></button>
+  <button class="tab" type="button" data-page="profile"><span class="i"></span><span class="l">ملفي</span></button>
+</nav>
+
+<button class="fab" id="fab" type="button" aria-label="مساعد ترايدنت">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#12263a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9.9 9.9 0 0 1-3.4-.6L3 21l1.7-4.6A8.4 8.4 0 0 1 3.6 11.5 8.4 8.4 0 0 1 12 3a8.4 8.4 0 0 1 9 8.5z"/></svg>
+</button>
+
+<div class="sheet" id="sheet">
+  <div class="sheet-hd">
+    <div class="grow">
+      <b id="chatTitle">مساعد ترايدنت</b>
+      <small id="chatSub">أسأل عن الشهادات والرتب والشحن</small>
+    </div>
+    <button class="x" id="chatClose" type="button">×</button>
+  </div>
+  <div class="msgs" id="msgs"></div>
+  <div class="chips" id="chips"></div>
+  <div class="chat-in">
+    <input id="chatInput" type="text" placeholder="اكتب سؤالك..." autocomplete="off">
+    <button id="chatSend" type="button">إرسال</button>
+  </div>
+</div>
+
+<noscript><div style="padding:20px;text-align:center;font-family:Tahoma">من فضلك فعّل الجافاسكريبت في المتصفح عشان الأبلكيشن يشتغل.</div></noscript>
+<script>
+/* ===== Trident Seafarers App — ES5, no external dependencies ===== */
+var ICON = {
+  home:'<path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/>',
+  news:'<path d="M4 5h13v14H4z"/><path d="M17 8h3v9a2 2 0 0 1-2 2h-1"/><path d="M7 9h7M7 12h7M7 15h4"/>',
+  services:'<path d="M3 8h18v11H3z"/><path d="M9 8V5h6v3"/>',
+  cert:'<circle cx="12" cy="9" r="5"/><path d="M8.5 13.5 7 21l5-2.5 5 2.5-1.5-7.5"/>',
+  user:'<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/>',
+  ship:'<path d="M3 15h18l-2.5 5h-13z"/><path d="M6 15V8h12v7"/><path d="M12 3v5"/>',
+  box:'<path d="M12 3 3 7.5v9L12 21l9-4.5v-9z"/><path d="M3 7.5 12 12l9-4.5M12 12v9"/>',
+  plane:'<path d="M10 3.5 12 3l1.5 7.5 6.5 4v2l-6.5-2L12 21l-2-1 1.5-6.5-6.5-2v-2l6.5-2z"/>',
+  truck:'<path d="M2 7h11v9H2z"/><path d="M13 10h4l3 3v3h-7z"/><circle cx="6" cy="18" r="1.6"/><circle cx="17" cy="18" r="1.6"/>',
+  doc:'<path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/><path d="M9 12h6M9 16h4"/>',
+  bell:'<path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2.5h-15z"/><path d="M10 20a2 2 0 0 0 4 0"/>',
+  cal:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',
+  dl:'<path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 21h16"/>',
+  share:'<circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8 15.8 6.2M8.2 13.2l7.6 4.6"/>',
+  plus:'<path d="M12 5v14M5 12h14"/>',
+  trash:'<path d="M4 7h16"/><path d="M9 7V4h6v3"/><path d="M6 7l1 14h10l1-14"/>',
+  print:'<path d="M7 8V3h10v5"/><rect x="4" y="8" width="16" height="8" rx="2"/><path d="M7 14h10v7H7z"/>',
+  check:'<path d="M4 12.5 9 18 20 6"/>',
+  chev:'<path d="M9 6l6 6-6 6"/>',
+  warn:'<path d="M12 3 2.5 20h19z"/><path d="M12 9v5M12 17.2v.1"/>',
+  search:'<circle cx="11" cy="11" r="7"/><path d="M16.5 16.5 21 21"/>',
+  phone:'<path d="M5 3h4l2 5-2.5 2a12 12 0 0 0 5.5 5.5L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/>',
+  lock:'<rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/>',
+  info:'<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.1"/>',
+  send:'<path d="M21 3 10.5 13.5"/><path d="M21 3l-6.5 18-4-8-8-4z"/>',
+  clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5.5l4 2"/>'
+};
+function ic(n,s){ s=s||22; return '<svg width="'+s+'" height="'+s+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">'+(ICON[n]||'')+'</svg>'; }
+
+function $(id){ return document.getElementById(id); }
+function esc(s){ if(s===null||s===undefined) return ''; return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+function on(el,ev,fn){ if(!el) return; if(el.addEventListener){ el.addEventListener(ev,fn,false); } else if(el.attachEvent){ el.attachEvent('on'+ev,fn); } }
+function trim(s){ return String(s||'').replace(/^\s+|\s+$/g,''); }
+
+/* ---------- storage ---------- */
+var LS = {
+  get:function(k,d){ try{ var v=window.localStorage.getItem(k); return v?JSON.parse(v):d; }catch(e){ return d; } },
+  set:function(k,v){ try{ window.localStorage.setItem(k,JSON.stringify(v)); return true; }catch(e){ return false; } },
+  del:function(k){ try{ window.localStorage.removeItem(k); }catch(e){} }
+};
+
+var S = {
+  lang: LS.get('sst_lang','ar'),
+  profile: LS.get('sst_profile',{}),
+  certs: LS.get('sst_certs',[]),
+  requests: LS.get('sst_requests',[]),
+  jobs_apps: LS.get('sst_jobapps',[]),
+  chat: LS.get('sst_chat',[]),
+  page:'home',
+  shipMode:'sea',
+  svcTab:'ship'
+};
+function save(){ LS.set('sst_lang',S.lang); LS.set('sst_profile',S.profile); LS.set('sst_certs',S.certs); LS.set('sst_requests',S.requests); LS.set('sst_jobapps',S.jobapps||[]); }
+
+/* ---------- i18n ---------- */
+var T = {};
+T.ar = {
+  appName:'ترايدنت', appSub:'TRIDENT · منصة البحارة',
+  navHome:'الرئيسية', navNews:'النشرة', navServices:'خدمات', navCerts:'شهاداتي', navProfile:'ملفي',
+  hello:'أهلاً يا بحار', helloName:'أهلاً يا {n}', complete:'ملفك مكتمل {p}%', finish:'كمّل ملفك', 
+  certAlert:'{n} شهادة محتاجة انتباه', certOk:'كل شهاداتك سارية', certNone:'لسه مضفتش شهادات',
+  addCert:'أضف شهادة', viewAll:'عرض الكل', quick:'خدمات سريعة',
+  qJobs:'فرص وتصاريح عمل', qJobsS:'شوف الفرص وقدّم طلبك', qShip:'حجز شحنة', qShipS:'بحري · بري · جوي',
+  qCerts:'شهاداتي وتنبيهاتها', qCertsS:'تنبيه قبل الانتهاء', qNews:'النشرة البحرية', qNewsS:'أخبار وحالة البحر يوميًا',
+  services:'خدمات ترايدنت', servicesS:'توكيلات ملاحية · تموين سفن · شحن · استيراد وتصدير',
+  tip:'معلومة اليوم', alertTitle:'تنبيهات الشهادات', noAlerts:'مفيش شهادات قربت تنتهي. تمام.',
+  newsTitle:'النشرة البحرية اليومية', newsSub:'حالة البحر في الإسكندرية وآخر أخبار الشحن',
+  seaCond:'حالة البحر — الإسكندرية', wave:'ارتفاع الموج', wind:'الرياح', temp:'الحرارة', seaTemp:'حرارة الماء', period:'زمن الموجة',
+  updated:'آخر تحديث', loading:'جاري التحميل...', retry:'إعادة المحاولة', srcFail:'مش قادر أجيب الأخبار دلوقتي. جرّب تاني أو افتح المصادر تحت.',
+  sources:'المصادر', tipTitle:'معلومة بحرية',
+  svcTitle:'الخدمات', tabShip:'حجز شحنة', tabJobs:'فرص وتصاريح', tabCompany:'الشركة',
+  shipTitle:'طلب حجز شحنة', shipSub:'اختار نوع الشحن واملأ البيانات، وهنبعتلك التأكيد على واتساب',
+  modeSea:'بحري', modeLand:'بري', modeAir:'جوي',
+  fMode:'نوع الشحن', fFrom:'من (ميناء/مدينة)', fTo:'إلى (ميناء/مدينة)', fCargo:'نوع البضاعة', fWeight:'الوزن (طن)',
+  fVolume:'الحجم (متر مكعب)', fContainer:'نوع الحاوية', fDG:'بضاعة خطرة؟', fReady:'تاريخ الجاهزية', fNotes:'ملاحظات',
+  fName:'الاسم', fPhone:'رقم الواتساب', fEmail:'الإيميل', fRank:'الرتبة', fNat:'الجنسية', fPassport:'رقم جواز السفر',
+  fSeaman:'رقم دفتر البحار', fDob:'تاريخ الميلاد', fAddr:'العنوان', fExp:'سنوات الخبرة', fVessel:'أنواع السفن', fAvail:'متاح للسفر من',
+  fEmergency:'رقم للطوارئ', fPhoto:'صورة شخصية', fDocs:'الأوراق',
+  sendWA:'إرسال على واتساب', sendMail:'إرسال بالإيميل', printBtn:'طباعة / حفظ PDF', saveBtn:'حفظ',
+  cancel:'إلغاء', delete:'حذف', edit:'تعديل', submit:'إرسال الطلب', sent:'تم الحفظ',
+  reqTitle:'طلباتي', reqEmpty:'مفيش طلبات لسه.', reqStatus:'بانتظار رد ترايدنت',
+  jobsTitle:'فرص عمل وتصاريح', jobsSub:'الفرص المنشورة من ترايدنت، وطلب التوظيف بتاعك',
+  jobsEmpty:'مفيش فرص منشورة دلوقتي — ابعت طلبك وهنكلمك أول ما تفتح فرصة مناسبة.',
+  apply:'قدّم على الفرصة', applyTitle:'طلب توظيف', sample:'نموذج توضيحي',
+  permitTitle:'تصاريح وخطابات العمل', permitBody:'التصريح بيتجهز عن طريق فريق ترايدنت وبيتسلّم للبحار بنفسه باليد. الأبلكيشن بياخد صورتك وصورة جواز السفر البحري ويسجل الطلب، والفريق بيتابعه معاك.',
+  permitNote:'ملاحظة: أي خطاب أو تصريح بيتطلب لوظيفة حقيقية عن طريق الشركة، ومفيش مقابل مادي على مجرد الخطاب.',
+  permitReq:'اطلب تصريح / خطاب', companyTitle:'خدمات ترايدنت', companyBody:'فرص وتصاريح عمل، شحن بحري وبري وجوي، شهادات وتنبيهات، وملف بحار موثّق.',
+  bookAppt:'احجز موعد', calLink:'احجز ميعاد على كال',
+  certsTitle:'شهاداتي', certsSub:'كل شهادة بيعاد انتهائها، والتنبيه قبل الميعاد',
+  addCertTitle:'إضافة شهادة', fCertType:'نوع الشهادة', fCertName:'اسم الشهادة (لو أخرى)', fCertNo:'رقم الشهادة',
+  fIssuer:'جهة الإصدار', fIssue:'تاريخ الإصدار', fExpiry:'تاريخ الانتهاء', fFile:'صورة/ملف الشهادة',
+  certsEmpty:'مفيش شهادات مضافة. ابدأ بإضافة شهادتك الأولى.', expiresIn:'فاضل {n} يوم', expired:'منتهية من {n} يوم', expiresToday:'تنتهي النهاردة',
+  addToCal:'تنزيل تنبيه للتقويم', shareBtn:'مشاركة', attached:'ملف مرفق', viewFile:'عرض', noFile:'بدون ملف',
+  profileTitle:'ملفي', profileSub:'بيانات التسجيل الكاملة للبحار',
+  secPersonal:'البيانات الشخصية', secSea:'بيانات العمل البحري', secDocs:'الأوراق والملفات',
+  saveProfile:'حفظ البيانات', profileSaved:'تم حفظ بياناتك على التليفون', 
+  exportFile:'ملف التسجيل (طباعة/PDF)', sendToCompany:'إرسال ملفي لترايدنت',
+  dataNote:'بياناتك محفوظة على تليفونك فقط (في المتصفح) وليست مرفوعة على أي سيرفر. عشان ترايدنت تستلم ملفك، استخدم أزرار الإرسال فوق.',
+  clearData:'مسح كل بياناتي', confirmClear:'متأكد؟ ده هيمسح كل بياناتك من التليفون.',
+  chatTitle:'مساعد ترايدنت', chatSub:'اسأل عن الشهادات والرتب والشحن', chatPh:'اكتب سؤالك...', send:'إرسال',
+  chatHello:'أهلاً! أنا مساعد ترايدنت. اسألني عن الشهادات، الرتب، أوراق البحار، أو الشحن — أو اختار سؤال من اللي تحت.',
+  chatFallback:'مش لاقي إجابة واضحة للسؤال ده. تقدر تسألني عن: الشهادات، الرتب، أوراق البحار، الشحن، أو خدمات ترايدنت. ولو محتاج حد من الشركة، ابعت على واتساب.',
+  foot:'ترايدنت — العمل · الشحنات · الشهادات', foot2:'منصة البحارة · بياناتك على تليفونك',
+  complete100:'ملفك كامل', years:'سنة', none:'—'
+};
+T.en = {
+  appName:'TRIDENT', appSub:'TRIDENT · Seafarers platform',
+  navHome:'Home', navNews:'Bulletin', navServices:'Services', navCerts:'Certificates', navProfile:'Profile',
+  hello:'Welcome aboard', helloName:'Welcome, {n}', complete:'Profile {p}% complete', finish:'Complete profile',
+  certAlert:'{n} certificate(s) need attention', certOk:'All certificates valid', certNone:'No certificates yet',
+  addCert:'Add certificate', viewAll:'View all', quick:'Quick actions',
+  qJobs:'Jobs & work permits', qJobsS:'See openings and apply', qShip:'Book a shipment', qShipS:'Sea · Land · Air',
+  qCerts:'My certificates', qCertsS:'Alerts before expiry', qNews:'Maritime bulletin', qNewsS:'Daily news and sea state',
+  services:'Trident services', servicesS:'Ship agency · Ship supply · Freight · Import & export',
+  tip:'Tip of the day', alertTitle:'Certificate alerts', noAlerts:'No certificates expiring soon.',
+  newsTitle:'Daily maritime bulletin', newsSub:'Alexandria sea state and latest shipping news',
+  seaCond:'Sea state — Alexandria', wave:'Wave height', wind:'Wind', temp:'Air temp', seaTemp:'Sea temp', period:'Wave period',
+  updated:'Updated', loading:'Loading...', retry:'Retry', srcFail:'Could not load news right now. Try again or open the sources below.',
+  sources:'Sources', tipTitle:'Maritime tip',
+  svcTitle:'Services', tabShip:'Book shipment', tabJobs:'Jobs & permits', tabCompany:'Company',
+  shipTitle:'Shipment booking request', shipSub:'Choose the mode, fill the details, and we confirm on WhatsApp',
+  modeSea:'Sea', modeLand:'Land', modeAir:'Air',
+  fMode:'Freight mode', fFrom:'From (port/city)', fTo:'To (port/city)', fCargo:'Cargo type', fWeight:'Weight (tons)',
+  fVolume:'Volume (cbm)', fContainer:'Container type', fDG:'Dangerous goods?', fReady:'Cargo ready date', fNotes:'Notes',
+  fName:'Name', fPhone:'WhatsApp number', fEmail:'Email', fRank:'Rank', fNat:'Nationality', fPassport:'Passport no.',
+  fSeaman:"Seaman's book no.", fDob:'Date of birth', fAddr:'Address', fExp:'Years of experience', fVessel:'Vessel types', fAvail:'Available from',
+  fEmergency:'Emergency contact', fPhoto:'Photo', fDocs:'Documents',
+  sendWA:'Send on WhatsApp', sendMail:'Send by email', printBtn:'Print / Save PDF', saveBtn:'Save',
+  cancel:'Cancel', delete:'Delete', edit:'Edit', submit:'Submit request', sent:'Saved',
+  reqTitle:'My requests', reqEmpty:'No requests yet.', reqStatus:'Awaiting Trident reply',
+  jobsTitle:'Jobs & work permits', jobsSub:'Openings published by Trident, and your job request',
+  jobsEmpty:'No openings published yet — send your request and we will contact you.',
+  apply:'Apply', applyTitle:'Job request', sample:'Sample',
+  permitTitle:'Work permits & letters', permitBody:'Permits are prepared by the Trident team and handed to the seafarer in person. The app takes your photo and your seafarer passport photo, records the request, and the team follows up with you.',
+  permitNote:'Note: any letter or permit is issued for a real job through the company; there is no fee for the letter itself.',
+  permitReq:'Request a letter / permit', companyTitle:'TRIDENT services', companyBody:'Jobs and permits, sea/land/air freight, certificates with alerts, and a verified seafarer file.',
+  bookAppt:'Book an appointment', calLink:'Book on Cal.com',
+  certsTitle:'My certificates', certsSub:'Every certificate with its expiry and a reminder before it',
+  addCertTitle:'Add certificate', fCertType:'Certificate type', fCertName:'Certificate name (if other)', fCertNo:'Certificate no.',
+  fIssuer:'Issuing authority', fIssue:'Issue date', fExpiry:'Expiry date', fFile:'Certificate file/photo',
+  certsEmpty:'No certificates added yet. Start with your first one.', expiresIn:'{n} days left', expired:'Expired {n} days ago', expiresToday:'Expires today',
+  addToCal:'Download calendar alert', shareBtn:'Share', attached:'File attached', viewFile:'View', noFile:'No file',
+  profileTitle:'My profile', profileSub:'Full seafarer registration',
+  secPersonal:'Personal details', secSea:'Sea service', secDocs:'Documents & files',
+  saveProfile:'Save details', profileSaved:'Saved on this phone',
+  exportFile:'Registration file (print/PDF)', sendToCompany:'Send my file to Trident',
+  dataNote:'Your data is stored on this phone only (in the browser) and is not uploaded to any server. To send it to Trident use the buttons above.',
+  clearData:'Erase all my data', confirmClear:'Are you sure? This deletes all your data from this phone.',
+  chatTitle:'Trident assistant', chatSub:'Ask about certificates, ranks and shipping', chatPh:'Type your question...', send:'Send',
+  chatHello:'Hi! I am the Trident assistant. Ask me about certificates, ranks, seafarer documents or shipping — or pick a question below.',
+  chatFallback:'I do not have a clear answer for that. I can help with: certificates, ranks, seafarer documents, shipping, or Trident services. For a person from the company, message us on WhatsApp.',
+  foot:'TRIDENT — Work · Shipments · Certificates', foot2:'Seafarers platform · your data stays on your phone',
+  complete100:'Profile complete', years:'yrs', none:'—'
+};
+function t(k){ var d=T[S.lang]||T.ar; return (d[k]!==undefined?d[k]:(T.ar[k]!==undefined?T.ar[k]:k)); }
+function tt(k,map){ var s=t(k); for(var p in map){ if(map.hasOwnProperty(p)){ s=s.split('{'+p+'}').join(map[p]); } } return s; }
+function L(o){ if(!o) return ''; return S.lang==='en' ? (o.en||o.ar||'') : (o.ar||o.en||''); }
+</script>
+<script>
+/* ---------- reference data ---------- */
+var RANKS = [
+ {ar:'ربان / قبطان',en:'Master / Captain'},
+ {ar:'ضابط أول',en:'Chief Officer'},
+ {ar:'ضابط ثاني',en:'Second Officer'},
+ {ar:'ضابط ثالث',en:'Third Officer'},
+ {ar:'مهندس أول',en:'Chief Engineer'},
+ {ar:'مهندس ثاني',en:'Second Engineer'},
+ {ar:'مهندس ثالث',en:'Third Engineer'},
+ {ar:'مهندس رابع',en:'Fourth Engineer'},
+ {ar:'كهربائي سفن (ETO)',en:'Electro-Technical Officer'},
+ {ar:'بوسن',en:'Bosun'},
+ {ar:'بحار ماهر (AB)',en:'Able Seaman (AB)'},
+ {ar:'بحار عادي (OS)',en:'Ordinary Seaman (OS)'},
+ {ar:'زيوت / أويلر',en:'Oiler'},
+ {ar:'موتورمان',en:'Motorman'},
+ {ar:'وايبر / غرفة ماكينات',en:'Wiper'},
+ {ar:'طباخ',en:'Cook'},
+ {ar:'ستيورد / ضيافة',en:'Steward / Messman'},
+ {ar:'طالب بحري - سطح',en:'Deck Cadet'},
+ {ar:'طالب بحري - ماكينات',en:'Engine Cadet'},
+ {ar:'ضابط عمليات ديناميكية (DPO)',en:'Dynamic Positioning Operator'},
+ {ar:'فني / لحام',en:'Fitter / Welder'},
+ {ar:'رتبة أخرى',en:'Other rank'}
+];
+var CERT_TYPES = [
+ {ar:'شهادة كفاءة (COC)',en:'Certificate of Competency (COC)'},
+ {ar:'شهادة مسؤوليات (COP)',en:'Certificate of Proficiency (COP)'},
+ {ar:'GMDSS',en:'GMDSS'},
+ {ar:'رادار / ARPA',en:'Radar / ARPA'},
+ {ar:'ECDIS',en:'ECDIS'},
+ {ar:'تدريب بحري أساسي (BST)',en:'Basic Safety Training (BST)'},
+ {ar:'مكافحة حريق متقدم',en:'Advanced Fire Fighting'},
+ {ar:'إسعافات أولية طبية',en:'Medical First Aid'},
+ {ar:'أمن السفينة (SSO / PSA)',en:'Ship Security (SSO / PSA)'},
+ {ar:'نجاة شخصية (PSSR)',en:'Personal Survival (PSSR)'},
+ {ar:'شهادة طبية (Medical)',en:'Medical fitness certificate'},
+ {ar:"دفتر بحار (Seaman's Book)",en:"Seaman's Book"},
+ {ar:'جواز سفر',en:'Passport'},
+ {ar:'شهادة تطعيمات (حمى صفراء)',en:'Vaccination (Yellow Fever)'},
+ {ar:'تدريب ناقلات (Tanker)',en:'Tanker familiarization'},
+ {ar:'شهادة أخرى',en:'Other certificate'}
+];
+var CONTAINERS = ['20 قدم جاف','40 قدم جاف','40 قدم هاي كيوب','20 قدم مبرد','40 قدم مبرد','حاوية مفتوحة (Open Top)','فلات راك','بضائع سائبة','بضائع عامة'];
+var JOBS = [
+ {id:'j1',rank:{ar:'ضابط ثاني',en:'Second Officer'},vessel:{ar:'سفينة جنرال كارجو',en:'General cargo vessel'},route:{ar:'الإسكندرية — المتوسط',en:'Alexandria — Mediterranean'},exp:{ar:'خبرة سنتين على الأقل',en:'2+ years experience'},requires:['selfie','passport','seabook','coc'],sample:true},
+ {id:'j2',rank:{ar:'مهندس ثالث',en:'Third Engineer'},vessel:{ar:'ناقلة مواد بترولية',en:'Oil tanker'},route:{ar:'رحلات دولية',en:'International voyages'},exp:{ar:'شهادات ناقلات سارية',en:'Valid tanker certificates'},requires:['selfie','passport','seabook','coc'],sample:true},
+ {id:'j3',rank:{ar:'بحار ماهر (AB)',en:'Able Seaman (AB)'},vessel:{ar:'سفينة بضائع عامة',en:'General cargo vessel'},route:{ar:'الإسكندرية — البحر الأحمر',en:'Alexandria — Red Sea'},exp:{ar:'دفتر بحار وشهادة طبية سارية',en:"Valid seaman's book and medical"},requires:['selfie','passport','seabook','medical'],sample:true}
+];
+var TIPS = [
+ {ar:'شهادة الكفاءة (COC) بتتجدد قبل انتهائها، والتأخير في التجديد ممكن يوقفك عن السفر. خلّي دايمًا ٦ شهور قبل الانتهاء.',en:'A Certificate of Competency must be renewed before expiry; late renewal can stop you sailing. Keep 6 months of margin.'},
+ {ar:'شهادة التدريب الأساسي (BST) بتشمل النجاة الشخصية ومكافحة الحريق والإسعافات الأولية والسلامة الشخصية، وغالبًا صلاحيتها ٥ سنين.',en:'Basic Safety Training covers personal survival, fire fighting, first aid and personal safety; it is usually valid for 5 years.'},
+ {ar:'قبل أي سفينة، راجع صلاحية الشهادة الطبية — شركات كتير مش بترفع بحار بشهادة طبية منتهية.',en:'Check your medical certificate before any vessel — many companies will not sign on a seafarer with an expired medical.'},
+ {ar:'دفتر البحار (Seaman\u2019s Book) بيتصدر من جهة رسمية (الدولة أو دولة العلم)، مش من شركة الشحن. الشركة بتساعد في الإجراءات بس.',en:"A Seaman's Book is issued by an official authority (your state or the flag state), not by a shipping company. A company only helps with the paperwork."},
+ {ar:'في الشحن البحري، الحجم والوزن هما اللي بيحددوا التسعير: الوزن الطن أو الحجم بالمتر المكعب — أيهم أكبر هو الأساس.',en:'In sea freight, pricing uses either weight (tons) or volume (cbm) — whichever is greater is the chargeable basis.'},
+ {ar:'LCL يعني شحنة مش كاملة بتتشارك مع شحنات تانية، وFCL يعني حاوية كاملة ليك. LCL أوفر للكميات الصغيرة.',en:'LCL means your cargo shares a container with others; FCL means a full container for you. LCL is cheaper for small volumes.'},
+ {ar:'البضائع الخطرة (DG) محتاجة إقرار وتغليف وملصقات حسب كود IMDG، ومينفعش تتحجز كبضاعة عادية.',en:'Dangerous goods need a declaration, packaging and labels under the IMDG Code, and cannot be booked as ordinary cargo.'},
+ {ar:'في الشحن الجوي، الوزن الحجمي (الطول×العرض×الارتفاع ÷ ٦٠٠٠) بيتقارن بالوزن الحقيقي، والأكبر هو اللي بيتحاسب عليه.',en:'In air freight the volumetric weight (L×W×H ÷ 6000) is compared with the actual weight, and the greater is charged.'},
+ {ar:'قبل توقيع عقد الشحن، اتأكد من شرط التسليم (Incoterms) مين بيدفع الشحن والتأمين والتخليص.',en:'Before signing, check the Incoterms: they decide who pays freight, insurance and customs clearance.'},
+ {ar:'صوّر كل شهاداتك وارفعها في الأبلكيشن — التنبيه بيشتغل قبل الانتهاء عشان تلحق التجديد.',en:'Photograph every certificate and add it to the app — the reminder fires before expiry so you can renew in time.'},
+ {ar:'اسمك في جواز السفر ودفتر البحار وشهادات الكفاءة لازم يكون متطابق، أي اختلاف بيعطل إجراءات السفر.',en:'Your name must match exactly across passport, seaman\u2019s book and certificates; any difference delays travel paperwork.'},
+ {ar:'ساعات العمل والراحة على السفينة منظمة باتفاقية MLC — اعرف حقوقك قبل ما توقع عقد العمل البحري (SEA).',en:'Hours of work and rest on board are regulated by the MLC Convention — know your rights before signing the Seafarer Employment Agreement (SEA).'}
+];
+</script>
+<script>
+/* ---------- helpers ---------- */
+function uid(){ return 'x'+Math.floor(Math.random()*1e9).toString(36)+Date.now().toString(36); }
+function pad2(n){ return n<10?'0'+n:''+n; }
+function todayISO(){ var d=new Date(); return d.getFullYear()+'-'+pad2(d.getMonth()+1)+'-'+pad2(d.getDate()); }
+function parseISO(s){ if(!s) return null; var p=String(s).split('-'); if(p.length<3) return null; var y=parseInt(p[0],10),m=parseInt(p[1],10),d=parseInt(p[2],10); if(!y||!m||!d) return null; return new Date(Date.UTC(y,m-1,d)); }
+function daysLeft(iso){ var d=parseISO(iso); if(!d) return null; var n=new Date(); var t=Date.UTC(n.getFullYear(),n.getMonth(),n.getDate()); return Math.round((d.getTime()-t)/86400000); }
+function fmtDate(iso){ var d=parseISO(iso); if(!d) return '—'; return pad2(d.getUTCDate())+'/'+pad2(d.getUTCMonth()+1)+'/'+d.getUTCFullYear(); }
+function fmtLong(d){ var days=['الأحد','الاتنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت']; var months=['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر']; if(S.lang==='en'){ var en=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday']; var em=['January','February','March','April','May','June','July','August','September','October','November','December']; return en[d.getDay()]+'، '+d.getDate()+' '+em[d.getMonth()]+' '+d.getFullYear(); } return days[d.getDay()]+'، '+d.getDate()+' '+months[d.getMonth()]+' '+d.getFullYear(); }
+function q(s){ return encodeURIComponent(String(s||'')); }
+function waLink(text){ return 'https://wa.me/?text='+q(text); }
+function mailLink(sub,body){ return 'mailto:?subject='+q(sub)+'&body='+q(body); }
+function icsEsc(s){ return String(s||'').replace(/\\/g,'\\\\').replace(/;/g,'\\;').replace(/,/g,'\\,').replace(/\r?\n/g,'\\n'); }
+function icsFor(c){
+  var d=parseISO(c.expiry); if(!d) return '';
+  var dt=function(x){ return x.getUTCFullYear()+pad2(x.getUTCMonth()+1)+pad2(x.getUTCDate()); };
+  var next=new Date(d.getTime()+86400000);
+  var name=(c.type==='other'?(c.name||''):L(certTypeObj(c.type)))+' — '+(c.no||'');
+  var out=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Trident//Seafarers//'+(S.lang==='en'?'EN':'AR'),'CALSCALE:GREGORIAN','BEGIN:VEVENT',
+    'UID:'+(c.id||uid())+'@trident','DTSTAMP:'+dt(new Date())+'T000000Z','DTSTART;VALUE=DATE:'+dt(d),'DTEND;VALUE=DATE:'+dt(next),
+    'SUMMARY:'+icsEsc((S.lang==='en'?'Certificate expiry: ':'انتهاء شهادة: ')+name),'DESCRIPTION:'+icsEsc((S.lang==='en'?'Issued by ':'جهة الإصدار ')+(c.issuer||'')),
+    'BEGIN:VALARM','TRIGGER:-P30D','ACTION:DISPLAY','DESCRIPTION:'+icsEsc(S.lang==='en'?'30 days to expiry':'فاضل ٣٠ يوم على انتهاء الشهادة'),'END:VALARM',
+    'BEGIN:VALARM','TRIGGER:-P7D','ACTION:DISPLAY','DESCRIPTION:'+icsEsc(S.lang==='en'?'7 days to expiry':'فاضل ٧ أيام على انتهاء الشهادة'),'END:VALARM',
+    'END:VEVENT','END:VCALENDAR'];
+  return out.join('\r\n');
+}
+function downloadText(name,mime,text){
+  try{
+    var blob=new Blob([text],{type:mime+';charset=utf-8'});
+    var url=URL.createObjectURL(blob);
+    var a=document.createElement('a'); a.href=url; a.download=name; a.style.display='none';
+    document.body.appendChild(a); a.click();
+    setTimeout(function(){ document.body.removeChild(a); URL.revokeObjectURL(url); },1500);
+  }catch(e){
+    var a2=document.createElement('a'); a2.href='data:'+mime+';charset=utf-8,'+encodeURIComponent(text); a2.download=name; a2.click();
+  }
+}
+function certTypeObj(id){ for(var i=0;i<CERT_TYPES.length;i++){ if(CERT_TYPES[i].ar===id) return CERT_TYPES[i]; } return {ar:id,en:id}; }
+
+/* ---------- files (IndexedDB with fallback) ---------- */
+var FDB=null, FDBOK=false;
+function initFiles(cb){
+  var done=false;
+  function fin(){ if(done) return; done=true; cb(); }
+  if(!window.indexedDB){ fin(); return; }
+  try{
+    var req=indexedDB.open('sst_files',1);
+    req.onupgradeneeded=function(){ try{ var db=req.result; if(!db.objectStoreNames.contains('f')){ db.createObjectStore('f',{keyPath:'id'}); } }catch(e){} };
+    req.onsuccess=function(){ FDB=req.result; FDBOK=true; fin(); };
+    req.onerror=function(){ fin(); };
+    req.onblocked=function(){ fin(); };
+    setTimeout(fin,1200);
+  }catch(e){ fin(); }
+}
+function lsFileKey(id){ return 'sst_file_'+id; }
+function putFile(rec,cb){
+  if(FDBOK){
+    try{
+      var tx=FDB.transaction('f','readwrite'); tx.objectStore('f').put(rec);
+      tx.oncomplete=function(){ cb(rec.id); };
+      tx.onerror=function(){ cb(rec.id); };
+      return;
+    }catch(e){}
+  }
+  try{ localStorage.setItem(lsFileKey(rec.id),JSON.stringify(rec)); cb(rec.id); }
+  catch(e){ cb(null); }
+}
+function getFile(id,cb){
+  if(!id){ cb(null); return; }
+  var fromLS=function(){ try{ var v=localStorage.getItem(lsFileKey(id)); cb(v?JSON.parse(v):null); }catch(e){ cb(null); } };
+  if(!FDBOK){ fromLS(); return; }
+  try{
+    var tx=FDB.transaction('f','readonly'); var r=tx.objectStore('f').get(id);
+    r.onsuccess=function(){ if(r.result){ cb(r.result); } else { fromLS(); } };
+    r.onerror=function(){ fromLS(); };
+  }catch(e){ fromLS(); }
+}
+function delFile(id){
+  if(!id) return;
+  try{ localStorage.removeItem(lsFileKey(id)); }catch(e){}
+  if(!FDBOK) return;
+  try{ var tx=FDB.transaction('f','readwrite'); tx.objectStore('f').delete(id); }catch(e){}
+}
+function readFileInput(inp,cb){
+  var f=inp.files&&inp.files[0]; if(!f){ cb(null); return; }
+  if(f.size>2500*1024){ alert(S.lang==='en'?'File is larger than 2.5 MB. Please upload a smaller photo or PDF.':'الملف أكبر من ٢.٥ ميجا. ارفع صورة أو PDF أصغر.'); inp.value=''; cb(null); return; }
+  var r=new FileReader();
+  r.onload=function(){ cb({id:uid(),name:f.name,type:f.type||'application/octet-stream',size:f.size,data:String(r.result)}); };
+  r.onerror=function(){ cb(null); };
+  r.readAsDataURL(f);
+}
+
+/* ---------- account / profile rules ---------- */
+function acct(){ return S.account||{}; }
+var PROFILE_FIELDS=[
+  {k:'name',l:'fName',req:true},{k:'phone',l:'fPhone',req:true},{k:'nationality',l:'fNat',req:true},
+  {k:'passportNo',l:'fPassport',req:true},{k:'seamanNo',l:'fSeaman',req:true},{k:'rank',l:'fRank',req:true},
+  {k:'dob',l:'fDob',req:true},{k:'address',l:'fAddr',req:false},{k:'experience',l:'fExp',req:false},
+  {k:'vessels',l:'fVessel',req:false},{k:'availableFrom',l:'fAvail',req:false},{k:'emergency',l:'fEmergency',req:false}
+];
+var DOC_KINDS=[
+  {k:'selfie',ar:'سيلفي الهوية (مطلوب)',en:'Identity selfie (required)'},
+  {k:'photo',ar:'صورة شخصية',en:'Personal photo'},
+  {k:'passport',ar:'صورة جواز السفر',en:'Passport copy'},
+  {k:'seabook',ar:'صورة دفتر البحار',en:'Seaman\u2019s book copy'},
+  {k:'coc',ar:'صورة شهادة الكفاءة',en:'COC copy'},
+  {k:'medical',ar:'الشهادة الطبية',en:'Medical certificate'},
+  {k:'other',ar:'أوراق أخرى',en:'Other documents'}
+];
+function docLabel(k){ for(var i=0;i<DOC_KINDS.length;i++){ if(DOC_KINDS[i].k===k) return L(DOC_KINDS[i]); } return k; }
+function profilePct(){
+  var filled=0, total=PROFILE_FIELDS.length;
+  for(var i=0;i<PROFILE_FIELDS.length;i++){ if(trim(S.profile[PROFILE_FIELDS[i].k])) filled++; }
+  return Math.round(filled*100/total);
+}
+function missingForJob(job){
+  var miss=[];
+  for(var i=0;i<PROFILE_FIELDS.length;i++){
+    var f=PROFILE_FIELDS[i];
+    if(f.req && !trim(S.profile[f.k])) miss.push(t(f.l));
+  }
+  var req=(job&&job.requires)?job.requires:['passport','seabook','coc'];
+  var docs=S.profile.docs||{};
+  for(var j=0;j<req.length;j++){ if(!docs[req[j]] || !docs[req[j]].fileId) miss.push(docLabel(req[j])); }
+  return miss;
+}
+function isRegistered(){ return !!(acct().name && acct().phone); }
+</script>
+<script>
+/* ---------- shell / router ---------- */
+var TABS=[['home','home','navHome'],['news','news','navNews'],['services','services','navServices'],['certs','cert','navCerts'],['profile','user','navProfile']];
+function renderShell(){
+  var html='';
+  for(var i=0;i<TABS.length;i++){
+    var tb=TABS[i];
+    html+='<button class="tab'+(S.page===tb[0]?' on':'')+'" type="button" data-page="'+tb[0]+'"><span class="i">'+ic(tb[1],23)+'</span><span class="l">'+esc(t(tb[2]))+'</span></button>';
+  }
+  $('tabs').innerHTML=html;
+  var btns=$('tabs').getElementsByTagName('button');
+  for(var k=0;k<btns.length;k++){ (function(b){ on(b,'click',function(){ go(b.getAttribute('data-page')); }); })(btns[k]); }
+  $('brandName').innerHTML=esc(t('appName'));
+  $('brandSub').innerHTML=esc(t('appSub'));
+  $('langBtn').innerHTML = S.lang==='ar'?'EN':'ع';
+  $('chatTitle').innerHTML=esc(t('chatTitle'));
+  $('chatSub').innerHTML=esc(t('chatSub'));
+  $('chatInput').setAttribute('placeholder',t('chatPh'));
+  $('chatSend').innerHTML=esc(t('send'));
+  document.documentElement.lang=S.lang;
+  document.documentElement.dir=(S.lang==='ar'?'rtl':'ltr');
+}
+function go(p){ S.page=p; render(); window.scrollTo(0,0); }
+function render(){
+  renderShell();
+  var el=$('main');
+  if(S.page==='home') el.innerHTML=viewHome();
+  else if(S.page==='news') el.innerHTML=viewNews();
+  else if(S.page==='services') el.innerHTML=viewServices();
+  else if(S.page==='certs') el.innerHTML=viewCerts();
+  else if(S.page==='profile') el.innerHTML=viewProfile();
+  el.innerHTML += '<div class="foot">'+esc(t('foot'))+'<br>'+esc(t('foot2'))+'</div>';
+  bindPage();
+}
+
+/* ---------- home ---------- */
+function dayWord(n){
+  if(S.lang==='en') return n===1?'day':'days';
+  if(n===1) return 'يوم';
+  if(n===2) return 'يومين';
+  if(n>=3&&n<=10) return 'أيام';
+  return 'يوم';
+}
+function certAlertTitle(n){
+  if(S.lang==='en') return n+(n===1?' certificate needs':' certificates need')+' attention';
+  if(n===1) return 'شهادة واحدة محتاجة انتباه';
+  if(n===2) return 'شهادتين محتاجين انتباه';
+  if(n<=10) return n+' شهادات محتاجة انتباه';
+  return n+' شهادة محتاجة انتباه';
+}
+function certStatus(c){
+  var d=daysLeft(c.expiry); if(d===null) return {cls:'gray',txt:''};
+  var txt;
+  if(d<0) txt=(S.lang==='en'?'Expired '+Math.abs(d)+' '+dayWord(Math.abs(d))+' ago':'منتهية من '+Math.abs(d)+' '+dayWord(Math.abs(d)));
+  else if(d===0) txt=t('expiresToday');
+  else txt=(S.lang==='en'?d+' '+dayWord(d)+' left':'فاضل '+d+' '+dayWord(d));
+  var cls = d<0?'red':(d<=30?'red':(d<=90?'amber':(d<=180?'yellow':'green')));
+  return {cls:cls,txt:txt};
+}
+function attentionCerts(){
+  var out=[];
+  for(var i=0;i<S.certs.length;i++){ var d=daysLeft(S.certs[i].expiry); if(d!==null && d<=90) out.push(S.certs[i]); }
+  return out;
+}
+function tipOfDay(){ var idx=Math.floor(Date.now()/86400000)%TIPS.length; return TIPS[idx]; }
+function viewHome(){
+  var name=acct().name||S.profile.name||'';
+  var pct=profilePct();
+  var h='';
+  h+='<div class="hero"><h1>'+esc(name?tt('helloName',{n:name}):t('hello'))+'</h1>';
+  h+='<p>'+esc(t('appSub'))+'</p>';
+  h+='<div class="bar"><i style="width:'+pct+'%"></i></div>';
+  h+='<div class="pct">'+esc(pct>=100?t('complete100'):tt('complete',{p:pct}))+'</div>';
+  if(pct<100) h+='<button class="btn gold" type="button" data-go="profile">'+esc(t('finish'))+'</button>';
+  h+='</div>';
+
+  var att=attentionCerts();
+  if(S.certs.length===0){
+    h+='<div class="note blue">'+esc(t('certNone'))+' — <a href="#" data-go="certs">'+esc(t('addCert'))+'</a></div>';
+  } else if(att.length){
+    h+='<div class="alertbox"><div class="row"><div style="color:#b3261e;margin-left:8px">'+ic('warn',22)+'</div><div class="grow"><div class="t">'+esc(certAlertTitle(att.length))+'</div>';
+    for(var i=0;i<att.length && i<3;i++){
+      var st=certStatus(att[i]);
+      h+='<div class="muted" style="margin-top:4px">'+esc((att[i].type==='other'?att[i].name:L(certTypeObj(att[i].type))))+' · <span class="pill '+st.cls+'">'+esc(st.txt)+'</span></div>';
+    }
+    h+='<button class="btn ghost sm" type="button" data-go="certs">'+esc(t('viewAll'))+'</button></div></div></div>';
+  } else {
+    h+='<div class="note" style="background:#e8f6ee;border-color:#c6e8d5;color:#12734a">'+esc(t('certOk'))+' · '+S.certs.length+'</div>';
+  }
+
+  h+='<div class="sec"><h2>'+esc(t('quick'))+'</h2></div><div class="grid">';
+  h+=qc('services','box',t('qShip'),t('qShipS'),'services');
+  h+=qc('services','doc',t('qJobs'),t('qJobsS'),'services');
+  h+=qc('certs','cert',t('qCerts'),t('qCertsS'),'certs');
+  h+=qc('news','news',t('qNews'),t('qNewsS'),'news');
+  h+='</div>';
+
+  h+='<div class="sec"><h2>'+esc(t('services'))+'</h2></div>';
+  h+='<div class="card"><div class="row"><div style="color:#0d5f86;margin-left:10px">'+ic('ship',26)+'</div><div class="grow"><h3>'+esc(t('companyTitle'))+'</h3><p>'+esc(t('servicesS'))+'</p></div></div>';
+  h+='<button class="btn ghost sm" type="button" data-go="services">'+esc(t('viewAll'))+'</button></div>';
+
+  h+='<div class="sec"><h2>'+esc(t('tip'))+'</h2></div>';
+  h+='<div class="card"><p style="color:#12263a;font-size:13.5px">'+esc(L(tipOfDay()))+'</p></div>';
+  return h;
+}
+function qc(page,icon,title,sub){
+  return '<div class="qc" data-go="'+page+'"><div class="ic">'+ic(icon,20)+'</div><b>'+esc(title)+'</b><span>'+esc(sub)+'</span></div>';
+}
+
+/* ---------- news ---------- */
+var FEEDS=[
+  {name:'gCaptain',url:'https://gcaptain.com/feed/'},
+  {name:'Splash 247',url:'https://splash247.com/feed/'},
+  {name:'Marine Insight',url:'https://www.marineinsight.com/feed/'}
+];
+var newsCache=null, seaCache=null;
+function viewNews(){
+  var h='';
+  h+='<div class="sec" style="margin-top:14px"><h2>'+esc(t('newsTitle'))+'</h2></div>';
+  h+='<div class="muted" style="margin-bottom:8px">'+esc(fmtLong(new Date()))+'</div>';
+  h+='<div id="seaBox" class="card"><div class="row"><div style="color:#1b6f8c;margin-left:10px">'+ic('ship',24)+'</div><div class="grow"><h3>'+esc(t('seaCond'))+'</h3><p id="seaLine">'+esc(t('loading'))+'</p></div></div></div>';
+  h+='<div class="sec"><h2>'+esc(t('newsSub'))+'</h2></div><div id="newsBox"><div class="empty">'+esc(t('loading'))+'</div></div>';
+  h+='<div class="sec"><h2>'+esc(t('tipTitle'))+'</h2></div><div class="card"><p style="color:#12263a;font-size:13.5px">'+esc(L(tipOfDay()))+'</p></div>';
+  h+='<div class="sec"><h2>'+esc(t('sources'))+'</h2></div><div class="card">';
+  for(var i=0;i<FEEDS.length;i++){ h+='<div style="padding:6px 0"><a href="'+esc(FEEDS[i].url.replace('/feed/','/'))+'" target="_blank" rel="noopener">'+esc(FEEDS[i].name)+'</a></div>'; }
+  h+='</div>';
+  return h;
+}
+function loadSea(){
+  var url='https://marine-api.open-meteo.com/v1/marine?latitude=31.2001&longitude=29.9187&current=wave_height,wave_period,sea_surface_temperature&timezone=Africa/Cairo';
+  var url2='https://api.open-meteo.com/v1/forecast?latitude=31.2001&longitude=29.9187&current=wind_speed_10m,temperature_2m&timezone=Africa/Cairo';
+  xhrJSON(url,function(a){ xhrJSON(url2,function(b){ renderSea(a,b); }); });
+}
+function xhrJSON(url,cb){
+  try{
+    var x=new XMLHttpRequest(); x.open('GET',url,true); x.timeout=15000;
+    x.onreadystatechange=function(){ if(x.readyState===4){ if(x.status>=200&&x.status<300){ try{ cb(JSON.parse(x.responseText)); }catch(e){ cb(null); } } else cb(null); } };
+    x.ontimeout=function(){ cb(null); };
+    x.send();
+  }catch(e){ cb(null); }
+}
+function renderSea(a,b){
+  var el=$('seaLine'); if(!el) return;
+  if(!a||!a.current){ el.innerHTML=esc(t('srcFail')); return; }
+  var c=a.current, w=b&&b.current?b.current:null;
+  var h='';
+  h+='<span class="pill blue">'+esc(t('wave'))+': '+(c.wave_height!==null&&c.wave_height!==undefined?c.wave_height+' م':'—')+'</span> ';
+  h+='<span class="pill blue">'+esc(t('period'))+': '+(c.wave_period?c.wave_period+' ث':'—')+'</span> ';
+  h+='<span class="pill blue">'+esc(t('seaTemp'))+': '+(c.sea_surface_temperature?Math.round(c.sea_surface_temperature)+'°':'—')+'</span>';
+  if(w) h+='<br><span class="pill gray">'+esc(t('wind'))+': '+Math.round(w.wind_speed_10m)+' كم/س · '+esc(t('temp'))+': '+Math.round(w.temperature_2m)+'°</span>';
+  el.innerHTML=h;
+}
+function loadNews(){
+  var box=$('newsBox'); if(!box) return;
+  var all=[], done=0;
+  for(var i=0;i<FEEDS.length;i++){ (function(f){
+    var u='https://api.rss2json.com/v1/api.json?rss_url='+q(f.url)+'&count=4';
+    xhrJSON(u,function(d){
+      done++;
+      if(d && d.status==='ok' && d.items){ for(var j=0;j<d.items.length;j++){ all.push({title:d.items[j].title,link:d.items[j].link,date:d.items[j].pubDate,src:f.name}); } }
+      if(done===FEEDS.length){ renderNews(all); }
+    });
+  })(FEEDS[i]); }
+}
+function renderNews(items){
+  var box=$('newsBox'); if(!box) return;
+  if(!items||!items.length){ box.innerHTML='<div class="note">'+esc(t('srcFail'))+'</div>'; return; }
+  items.sort(function(a,b){ return new Date(b.date)-new Date(a.date); });
+  var seen={}, h='';
+  for(var i=0;i<items.length && i<9;i++){
+    var it=items[i]; if(seen[it.title]) continue; seen[it.title]=1;
+    var d=it.date?new Date(it.date):null;
+    h+='<a class="news" href="'+esc(it.link)+'" target="_blank" rel="noopener"><span class="src"></span><span class="b"><b dir="auto">'+esc(it.title)+'</b><small>'+esc(it.src)+(d?' · '+esc(fmtDate(d.toISOString().slice(0,10))):'')+'</small></span></a>';
+  }
+  box.innerHTML=h;
+}
+</script>
+<script>
+/* ---------- services ---------- */
+function viewServices(){
+  var h='';
+  h+='<div class="sec" style="margin-top:14px"><h2>'+esc(t('svcTitle'))+'</h2></div>';
+  h+='<div class="tabsr">';
+  h+='<button type="button" data-tab="ship" class="'+(S.svcTab==='ship'?'on':'')+'">'+esc(t('tabShip'))+'</button>';
+  h+='<button type="button" data-tab="jobs" class="'+(S.svcTab==='jobs'?'on':'')+'">'+esc(t('tabJobs'))+'</button>';
+  h+='<button type="button" data-tab="company" class="'+(S.svcTab==='company'?'on':'')+'">'+esc(t('tabCompany'))+'</button>';
+  h+='</div>';
+  if(S.svcTab==='jobs') h+=viewJobs();
+  else if(S.svcTab==='company') h+=viewCompany();
+  else h+=viewShipForm();
+  return h;
+}
+function opt(list,sel,valKey){
+  var h='';
+  for(var i=0;i<list.length;i++){
+    var v = valKey? list[i][valKey] : L(list[i]);
+    h+='<option value="'+esc(v)+'"'+(v===sel?' selected':'')+'>'+esc(v)+'</option>';
+  }
+  return h;
+}
+function viewShipForm(){
+  var p=S.profile;
+  var mode=S.shipMode||'sea';
+  var h='<div class="card"><h3>'+esc(t('shipTitle'))+'</h3><p>'+esc(t('shipSub'))+'</p>';
+  h+='<div class="tabsr" style="margin-top:10px">';
+  h+='<button type="button" data-mode="sea" class="'+(mode==='sea'?'on':'')+'">'+esc(t('modeSea'))+'</button>';
+  h+='<button type="button" data-mode="land" class="'+(mode==='land'?'on':'')+'">'+esc(t('modeLand'))+'</button>';
+  h+='<button type="button" data-mode="air" class="'+(mode==='air'?'on':'')+'">'+esc(t('modeAir'))+'</button>';
+  h+='</div>';
+  h+='<div class="field"><label>'+esc(t('fFrom'))+'</label><input id="shFrom" type="text" placeholder="'+(mode==='air'?'CAI → FRA':'Alexandria → Jeddah')+'"></div>';
+  h+='<div class="field"><label>'+esc(t('fTo'))+'</label><input id="shTo" type="text"></div>';
+  h+='<div class="field"><label>'+esc(t('fCargo'))+'</label><input id="shCargo" type="text"></div>';
+  h+='<div class="grid" style="margin:0 -5px">';
+  h+='<div style="width:50%;padding:0 5px"><div class="field"><label>'+esc(t('fWeight'))+'</label><input id="shWeight" type="number" inputmode="decimal"></div></div>';
+  h+='<div style="width:50%;padding:0 5px"><div class="field"><label>'+esc(t('fVolume'))+'</label><input id="shVolume" type="number" inputmode="decimal"></div></div>';
+  h+='</div>';
+  if(mode==='sea'){
+    h+='<div class="field"><label>'+esc(t('fContainer'))+'</label><select id="shContainer"><option value="">—</option>'+opt(CONTAINERS,'')+'</select></div>';
+  }
+  h+='<div class="field"><label>'+esc(t('fDG'))+'</label><select id="shDG"><option value="no">'+(S.lang==='en'?'No':'لا')+'</option><option value="yes">'+(S.lang==='en'?'Yes':'نعم')+'</option></select></div>';
+  h+='<div class="field"><label>'+esc(t('fReady'))+'</label><input id="shReady" type="date"></div>';
+  h+='<div class="field"><label>'+esc(t('fNotes'))+'</label><textarea id="shNotes"></textarea></div>';
+  h+='<div class="field"><label>'+esc(t('fName'))+'</label><input id="shName" type="text" value="'+esc(p.name||acct().name||'')+'"></div>';
+  h+='<div class="field"><label>'+esc(t('fPhone'))+'</label><input id="shPhone" type="tel" value="'+esc(p.phone||acct().phone||'')+'"></div>';
+  h+='<button class="btn gold" type="button" data-act="shipSubmit">'+esc(t('submit'))+'</button>';
+  h+='<a class="btn ghost" style="text-align:center;margin-top:8px" href="https://cal.com/trident" target="_blank" rel="noopener">'+esc(t('calLink'))+'</a>';
+  h+='</div>';
+  var reqs=S.requests||[];
+  h+='<div class="sec"><h2>'+esc(t('reqTitle'))+'</h2></div>';
+  if(!reqs.length){ h+='<div class="empty">'+esc(t('reqEmpty'))+'</div>'; }
+  else{
+    h+='<div class="card"><ul class="list">';
+    for(var i=reqs.length-1;i>=0;i--){
+      var r=reqs[i];
+      h+='<li><div class="row"><div class="grow"><b style="font-size:13.5px">'+esc(r.modeLabel+' · '+(r.from||'')+' → '+(r.to||''))+'</b><div class="muted">'+esc(r.cargo||'')+' · '+esc(fmtDate(r.date))+'</div></div><span class="pill amber">'+esc(t('reqStatus'))+'</span></div>';
+      h+='<div style="margin-top:6px"><button class="btn ghost sm" type="button" data-act="reqShare" data-id="'+esc(r.id)+'">'+esc(t('sendWA'))+'</button></div></li>';
+    }
+    h+='</ul></div>';
+  }
+  return h;
+}
+function viewJobs(){
+  var h='';
+  var missAll=missingForJob(null);
+  h+='<div class="card"><h3>'+esc(t('jobsTitle'))+'</h3><p>'+esc(t('jobsSub'))+'</p></div>';
+  if(missAll.length){
+    h+='<div class="note">'+esc(S.lang==='en'?'To apply for a job your full profile must be complete, including the seafarer passport number and the required documents.':'عشان تقدّم على وظيفة، لازم ملفك يكون كامل — بما فيه رقم الجواز البحري والأوراق المطلوبة.')+'</div>';
+  }
+  for(var i=0;i<JOBS.length;i++){
+    var j=JOBS[i];
+    h+='<div class="card"><div class="row"><div class="grow"><h3>'+esc(L(j.rank))+' '+(j.sample?'<span class="badge">'+esc(t('sample'))+'</span>':'')+'</h3>';
+    h+='<p>'+esc(L(j.vessel))+' · '+esc(L(j.route))+'</p><p style="margin-top:4px">'+esc(L(j.exp))+'</p></div></div>';
+    h+='<button class="btn sm '+(missAll.length?'ghost':'gold')+'" type="button" data-act="apply" data-id="'+esc(j.id)+'">'+esc(t('apply'))+'</button>';
+    h+='</div>';
+  }
+  h+='<div class="sec"><h2>'+esc(t('permitTitle'))+'</h2></div>';
+  h+='<div class="card"><p style="color:#12263a;font-size:13.5px">'+esc(t('permitBody'))+'</p>';
+  h+='<div class="note" style="margin-top:10px">'+esc(t('permitNote'))+'</div>';
+  h+='<button class="btn ghost sm" type="button" data-act="permit">'+esc(t('permitReq'))+'</button></div>';
+  h+=permitList();
+  var apps=S.jobapps||[];
+  if(apps.length){
+    h+='<div class="sec"><h2>'+esc(t('applyTitle'))+'</h2></div><div class="card"><ul class="list">';
+    for(var k=apps.length-1;k>=0;k--){ h+='<li><b style="font-size:13.5px">'+esc(apps[k].rank)+'</b><div class="muted">'+esc(fmtDate(apps[k].date))+' · <span class="pill amber">'+esc(t('reqStatus'))+'</span></div></li>'; }
+    h+='</ul></div>';
+  }
+  return h;
+}
+function viewCompany(){
+  var h='<div class="card"><h3>'+esc(t('companyTitle'))+'</h3><p style="color:#12263a;font-size:13.5px">'+esc(t('companyBody'))+'</p>';
+  h+='<div style="margin-top:10px"><span class="tag">'+(S.lang==='en'?'Ship agency':'توكيلات ملاحية')+'</span><span class="tag">'+(S.lang==='en'?'Ship supply':'تموين سفن')+'</span><span class="tag">'+(S.lang==='en'?'Freight':'شحن')+'</span><span class="tag">'+(S.lang==='en'?'Import & export':'استيراد وتصدير')+'</span><span class="tag">'+(S.lang==='en'?'Crew documents':'أوراق البحارة')+'</span></div>';
+  h+='<a class="btn gold" style="text-align:center;margin-top:12px" href="https://cal.com/trident" target="_blank" rel="noopener">'+esc(t('bookAppt'))+'</a></div>';
+  h+='<div class="card"><div class="row"><div style="color:#0d5f86;margin-left:10px">'+ic('phone',22)+'</div><div class="grow"><b style="font-size:13.5px">'+(S.lang==='en'?'WhatsApp':'واتساب')+'</b><div class="muted">'+esc(t('foot'))+'</div></div></div>';
+  h+='<button class="btn ghost sm" type="button" data-act="waCompany">'+(S.lang==='en'?'Message us':'كلمنا على واتساب')+'</button></div>';
+  return h;
+}
+function shipText(r){
+  var lines=[];
+  lines.push((S.lang==='en'?'Shipment booking request':'طلب حجز شحنة')+' — ترايدنت');
+  lines.push((S.lang==='en'?'Mode: ':'النوع: ')+r.modeLabel);
+  lines.push((S.lang==='en'?'From: ':'من: ')+(r.from||''));
+  lines.push((S.lang==='en'?'To: ':'إلى: ')+(r.to||''));
+  lines.push((S.lang==='en'?'Cargo: ':'البضاعة: ')+(r.cargo||''));
+  if(r.weight) lines.push((S.lang==='en'?'Weight: ':'الوزن: ')+r.weight);
+  if(r.volume) lines.push((S.lang==='en'?'Volume: ':'الحجم: ')+r.volume);
+  if(r.container) lines.push((S.lang==='en'?'Container: ':'الحاوية: ')+r.container);
+  lines.push((S.lang==='en'?'Dangerous goods: ':'بضاعة خطرة: ')+(r.dg==='yes'?(S.lang==='en'?'Yes':'نعم'):(S.lang==='en'?'No':'لا')));
+  if(r.ready) lines.push((S.lang==='en'?'Ready date: ':'تاريخ الجاهزية: ')+r.ready);
+  if(r.notes) lines.push((S.lang==='en'?'Notes: ':'ملاحظات: ')+r.notes);
+  lines.push((S.lang==='en'?'Name: ':'الاسم: ')+(r.name||''));
+  lines.push((S.lang==='en'?'WhatsApp: ':'واتساب: ')+(r.phone||''));
+  return lines.join('\n');
+}
+</script>
+<script>
+/* ---------- certificates ---------- */
+function viewCerts(){
+  var h='<div class="sec" style="margin-top:14px"><h2>'+esc(t('certsTitle'))+'</h2><span class="more">'+S.certs.length+'</span></div>';
+  h+='<div class="muted" style="margin-bottom:8px">'+esc(t('certsSub'))+'</div>';
+  h+='<button class="btn gold" type="button" data-act="toggleCert">'+ic('plus',16)+' '+esc(t('addCertTitle'))+'</button>';
+  if(S.addingCert) h+=certForm();
+  var list=S.certs.slice(0).sort(function(a,b){ var x=daysLeft(a.expiry), y=daysLeft(b.expiry); if(x===null) x=99999; if(y===null) y=99999; return x-y; });
+  if(!list.length){ h+='<div class="card empty">'+esc(t('certsEmpty'))+'</div>'; }
+  for(var i=0;i<list.length;i++){
+    var c=list[i], st=certStatus(c);
+    var nm=(c.type==='other'?(c.name||t('fCertType')):L(certTypeObj(c.type)));
+    h+='<div class="card"><div class="row"><div class="grow"><h3>'+esc(nm)+'</h3>';
+    h+='<p>'+esc(c.no?((S.lang==='en'?'No. ':'رقم ')+c.no+' · '):'')+esc(c.issuer||'')+'</p>';
+    h+='<p class="muted" style="margin-top:3px">'+esc(t('fExpiry'))+': '+esc(fmtDate(c.expiry))+'</p></div>';
+    h+='<span class="pill '+st.cls+'">'+esc(st.txt)+'</span></div>';
+    h+='<div style="margin-top:8px">';
+    if(c.fileId) h+='<button class="btn ghost sm" type="button" data-act="certFile" data-id="'+esc(c.id)+'">'+esc(t('viewFile'))+'</button> ';
+    h+='<button class="btn ghost sm" type="button" data-act="certIcs" data-id="'+esc(c.id)+'">'+ic('cal',15)+' '+esc(t('addToCal'))+'</button> ';
+    h+='<button class="btn ghost sm" type="button" data-act="certShare" data-id="'+esc(c.id)+'">'+esc(t('shareBtn'))+'</button> ';
+    h+='<button class="btn danger sm" type="button" data-act="certDel" data-id="'+esc(c.id)+'">'+esc(t('delete'))+'</button>';
+    h+='</div></div>';
+  }
+  return h;
+}
+function certForm(){
+  var h='<div class="card" style="border:1.5px solid #d9a441"><h3>'+esc(t('addCertTitle'))+'</h3>';
+  h+='<div class="field"><label>'+esc(t('fCertType'))+'</label><select id="cfType">'+opt(CERT_TYPES,'',null)+'</select></div>';
+  h+='<div class="field"><label>'+esc(t('fCertName'))+'</label><input id="cfName" type="text"></div>';
+  h+='<div class="field"><label>'+esc(t('fCertNo'))+'</label><input id="cfNo" type="text"></div>';
+  h+='<div class="field"><label>'+esc(t('fIssuer'))+'</label><input id="cfIssuer" type="text" placeholder="'+(S.lang==='en'?'e.g. Panama Maritime Authority':'مثال: هيئة النقل البحري')+'"></div>';
+  h+='<div class="grid" style="margin:0 -5px">';
+  h+='<div style="width:50%;padding:0 5px"><div class="field"><label>'+esc(t('fIssue'))+'</label><input id="cfIssue" type="date"></div></div>';
+  h+='<div style="width:50%;padding:0 5px"><div class="field"><label>'+esc(t('fExpiry'))+'</label><input id="cfExpiry" type="date"></div></div>';
+  h+='</div>';
+  h+='<div class="field"><label>'+esc(t('fFile'))+'</label><input id="cfFile" type="file" accept="image/*,application/pdf"></div>';
+  h+='<button class="btn gold" type="button" data-act="certSave">'+esc(t('saveBtn'))+'</button>';
+  h+='<button class="btn ghost" type="button" data-act="toggleCert">'+esc(t('cancel'))+'</button>';
+  h+='</div>';
+  return h;
+}
+function certText(c){
+  var nm=(c.type==='other'?(c.name||''):L(certTypeObj(c.type)));
+  var st=certStatus(c);
+  var l=[];
+  l.push((S.lang==='en'?'Certificate':'شهادة')+': '+nm);
+  if(c.no) l.push((S.lang==='en'?'No: ':'رقم: ')+c.no);
+  if(c.issuer) l.push((S.lang==='en'?'Issuer: ':'جهة الإصدار: ')+c.issuer);
+  if(c.issue) l.push((S.lang==='en'?'Issued: ':'الإصدار: ')+fmtDate(c.issue));
+  l.push((S.lang==='en'?'Expires: ':'الانتهاء: ')+fmtDate(c.expiry));
+  l.push(st.txt);
+  l.push('— '+(S.lang==='en'?'from the Trident seafarers app':'من أبلكيشن ترايدنت'));
+  return l.join('\n');
+}
+
+/* ---------- profile ---------- */
+function viewProfile(){
+  var p=S.profile, d=p.docs||{}, pct=profilePct();
+  var h='<div class="sec" style="margin-top:14px"><h2>'+esc(t('profileTitle'))+'</h2><span class="more">'+pct+'%</span></div>';
+  h+='<div class="hero" style="margin-top:0;padding:13px"><div class="bar"><i style="width:'+pct+'%"></i></div><div class="pct">'+esc(pct>=100?t('complete100'):tt('complete',{p:pct}))+'</div></div>';
+  var st=statusState();
+  h+='<div class="card" style="border:1.5px solid '+(st==='approved'?'#bfe6d2':(st==='rejected'?'#f3d0cb':'#e2eaf2'))+'">';
+  if(st==='approved'){
+    h+='<div class="row"><div style="color:#12734a;margin-left:9px">'+ic('check',24)+'</div><div class="grow"><b style="font-size:14px">'+esc(S.lang==='en'?'Verified seafarer':'بحار موثّق')+'</b><div class="muted">'+esc(S.lang==='en'?'Your papers were reviewed by Trident. You can apply for jobs.':'أوراقك اتراجعت من ترايدنت. تقدر تقدم على الوظائف.')+'</div></div><span class="pill green">✓</span></div>';
+  } else if(st==='pending'){
+    h+='<div class="row"><div style="color:#9a5b00;margin-left:9px">'+ic('clock',24)+'</div><div class="grow"><b style="font-size:14px">'+esc(S.lang==='en'?'Under review':'ملفك في المراجعة')+'</b><div class="muted">'+esc(S.lang==='en'?'Trident is reviewing your papers. When approved you get a verification code to enter here.':'ترايدنت بتراجع أوراقك. لما تتم الموافقة هتاخد كود توثيق تدخله هنا.')+'</div></div><span class="pill amber">…</span></div>';
+    h+='<div class="field" style="margin-top:10px"><label>'+esc(S.lang==='en'?'Verification code':'كود التوثيق')+'</label><input id="vcInput" type="text" placeholder="SST-XXXXXX"></div><button class="btn gold sm" type="button" data-act="verifyCode">'+esc(S.lang==='en'?'Verify':'توثيق')+'</button>';
+  } else if(st==='rejected'){
+    h+='<div class="row"><div style="color:#b3261e;margin-left:9px">'+ic('warn',24)+'</div><div class="grow"><b style="font-size:14px">'+esc(S.lang==='en'?'Review rejected':'المراجعة اترفضت')+'</b><div class="muted">'+esc((S.status&&S.status.reason)||'')+'</div></div></div>';
+    h+='<button class="btn ghost sm" type="button" data-act="submitReview">'+esc(S.lang==='en'?'Resubmit':'إعادة الإرسال')+'</button>';
+  } else {
+    h+='<div class="row"><div style="color:#0d5f86;margin-left:9px">'+ic('lock',24)+'</div><div class="grow"><b style="font-size:14px">'+esc(S.lang==='en'?'Not verified yet':'ملفك لسه مش متوثّق')+'</b><div class="muted">'+esc(S.lang==='en'?'Complete your data, upload the documents and a selfie, then send for review.':'كمّل بياناتك وارفع الأوراق والسيلفي، وبعدين ابعت للمراجعة.')+'</div></div><span class="pill gray">—</span></div>';
+    h+='<button class="btn gold" type="button" data-act="submitReview">'+esc(S.lang==='en'?'Send for review':'إرسال للمراجعة')+'</button>';
+  }
+  h+='</div>';
+
+  h+='<div class="card"><h3>'+esc(t('secPersonal'))+'</h3>';
+  h+=field('pfName','fName',p.name||acct().name||'','text');
+  h+=field('pfPhone','fPhone',p.phone||acct().phone||'','tel');
+  h+=field('pfNat','fNat',p.nationality||'','text');
+  h+=field('pfDob','fDob',p.dob||'','date');
+  h+=field('pfPassport','fPassport',p.passportNo||'','text');
+  h+=field('pfSeaman','fSeaman',p.seamanNo||'','text');
+  h+=field('pfAddr','fAddr',p.address||'','text');
+  h+=field('pfEmergency','fEmergency',p.emergency||'','tel');
+  h+='</div>';
+
+  h+='<div class="card"><h3>'+esc(t('secSea'))+'</h3>';
+  h+='<div class="field"><label>'+esc(t('fRank'))+'</label><select id="pfRank"><option value="">—</option>';
+  for(var i=0;i<RANKS.length;i++){ h+='<option value="'+esc(L(RANKS[i]))+'"'+(L(RANKS[i])===(p.rank||'')?' selected':'')+'>'+esc(L(RANKS[i]))+'</option>'; }
+  h+='</select></div>';
+  h+=field('pfExp','fExp',p.experience||'','number');
+  h+=field('pfVessels','fVessel',p.vessels||'','text');
+  h+=field('pfAvail','fAvail',p.availableFrom||'','date');
+  h+='</div>';
+
+  h+='<div class="card"><h3>'+esc(t('secDocs'))+'</h3>';
+  for(var k=0;k<DOC_KINDS.length;k++){
+    var kind=DOC_KINDS[k].k, rec=d[kind];
+    h+='<div class="row" style="padding:8px 0;border-bottom:1px solid #eef2f6"><div class="grow"><b style="font-size:13px">'+esc(docLabel(kind))+'</b>';
+    h+='<div class="muted">'+esc(rec&&rec.fileId?(t('attached')+' · '+rec.name):t('noFile'))+'</div></div>';
+    h+='<label class="btn ghost sm" style="margin:0;cursor:pointer">'+esc(rec&&rec.fileId?(S.lang==='en'?'Replace':'تغيير'):(S.lang==='en'?'Upload':'ارفع'))+'<input type="file" accept="image/*,application/pdf"'+(kind==='selfie'?' capture="user"':'')+' style="display:none" data-doc="'+kind+'"></label>';
+    h+='</div>';
+  }
+  h+='</div>';
+
+  h+='<button class="btn gold" type="button" data-act="profileSave">'+esc(t('saveProfile'))+'</button>';
+  h+='<div class="note blue" style="margin-top:12px">'+esc(t('dataNote'))+'</div>';
+  h+='<button class="btn ghost" type="button" data-act="profilePrint">'+ic('print',16)+' '+esc(t('exportFile'))+'</button>';
+  h+='<button class="btn ghost" type="button" data-act="profileWA">'+ic('share',16)+' '+esc(t('sendToCompany'))+'</button>';
+  h+='<button class="btn danger" type="button" data-act="clearAll">'+esc(t('clearData'))+'</button>';
+  h+='<div style="text-align:center;margin-top:16px"><a href="#" data-act="adminOpen" style="font-size:12px;color:#8697a8">'+esc(S.lang==='en'?'Trident admin':'دخول إدارة ترايدنت')+'</a></div>';
+  return h;
+}
+function field(id,labelKey,val,type){
+  return '<div class="field"><label>'+esc(t(labelKey))+'</label><input id="'+id+'" type="'+(type||'text')+'" value="'+esc(val||'')+'"></div>';
+}
+function profileText(){
+  var p=S.profile;
+  var l=[];
+  l.push((S.lang==='en'?'Seafarer registration':'تسجيل بحار')+' — ترايدنت');
+  l.push((S.lang==='en'?'Name: ':'الاسم: ')+(p.name||''));
+  l.push((S.lang==='en'?'Phone: ':'الموبايل: ')+(p.phone||''));
+  l.push((S.lang==='en'?'Nationality: ':'الجنسية: ')+(p.nationality||''));
+  l.push((S.lang==='en'?'Rank: ':'الرتبة: ')+(p.rank||''));
+  l.push((S.lang==='en'?'Date of birth: ':'تاريخ الميلاد: ')+(p.dob?fmtDate(p.dob):''));
+  l.push((S.lang==='en'?'Seafarer passport no.: ':'رقم الجواز البحري: ')+(p.passportNo||''));
+  l.push((S.lang==='en'?"Seaman's book no.: ":'رقم دفتر البحار: ')+(p.seamanNo||''));
+  if(p.experience) l.push((S.lang==='en'?'Experience (years): ':'سنوات الخبرة: ')+p.experience);
+  if(p.vessels) l.push((S.lang==='en'?'Vessel types: ':'أنواع السفن: ')+p.vessels);
+  if(p.availableFrom) l.push((S.lang==='en'?'Available from: ':'متاح من: ')+p.availableFrom);
+  if(p.address) l.push((S.lang==='en'?'Address: ':'العنوان: ')+p.address);
+  if(p.emergency) l.push((S.lang==='en'?'Emergency contact: ':'رقم الطوارئ: ')+p.emergency);
+  if(S.certs.length){
+    l.push('');
+    l.push((S.lang==='en'?'Certificates:':'الشهادات:'));
+    for(var i=0;i<S.certs.length;i++){ var c=S.certs[i]; l.push('- '+((c.type==='other'?c.name:L(certTypeObj(c.type))))+(c.no?' #'+c.no:'')+' — '+fmtDate(c.expiry)+' ('+certStatus(c).txt+')'); }
+  }
+  var docs=S.profile.docs||{}, dn=[];
+  for(var k=0;k<DOC_KINDS.length;k++){ if(docs[DOC_KINDS[k].k]&&docs[DOC_KINDS[k].k].fileId) dn.push(docLabel(DOC_KINDS[k].k)); }
+  if(dn.length){ l.push(''); l.push((S.lang==='en'?'Documents attached in app: ':'أوراق مرفوعة في الأبلكيشن: ')+dn.join(', ')); }
+  return l.join('\n');
+}
+</script>
+<script>
+/* ---------- assistant (offline knowledge base) ---------- */
+var KB=[
+ {k:['شهادة كفاءة','كفاءة','coc','certificate of competency'],a:'شهادة الكفاءة (COC) هي الشهادة اللي بتخليك تشتغل برتبة معينة على السفينة (ضابط أو مهندس أو ربان). بتتصدر من السلطة البحرية بعد ساعات بحرية معينة وامتحانات، وبتتجدد قبل انتهائها. ضيفها في «شهاداتي» والأبلكيشن هينبهك قبل الميعاد.',e:'A Certificate of Competency (COC) is what qualifies you for a rank on board (officer, engineer or master). It is issued by a maritime authority after the required sea service and exams, and must be renewed before expiry. Add it in Certificates and the app will remind you in time.'},
+ {k:['مسؤوليات','cop','proficiency'],a:'شهادة المسؤوليات (COP) بتبين إنك خلصت التدريبات المطلوبة لرتبتك (سلامة، إطفاء، إسعافات، نجاة...). لازم تكون سارية مع الكفاءة قبل أي سفينة.',e:'A Certificate of Proficiency (COP) shows you completed the required training for your rank (safety, fire fighting, first aid, survival). It must be valid alongside your COC before joining a vessel.'},
+ {k:['stcw','تدريب أساسي','bst'],a:'تدريب السلامة الأساسي (BST) تحت اتفاقية STCW بيشمل: النجاة الشخصية، مكافحة الحريق، الإسعافات الأولية، والسلامة الشخصية والمسؤولية الاجتماعية. صلاحيته عادة ٥ سنين وبيتجدد بدورة تنشيطية.',e:'Basic Safety Training under STCW covers personal survival, fire fighting, elementary first aid, and personal safety and social responsibility. It is usually valid 5 years and is renewed with a refresher course.'},
+ {k:['gmds','جمدس'],a:'شهادة GMDSS هي شهادة الاتصالات البحرية (راديو/استغاثة). مطلوبة للضباط المسؤولين عن الاتصالات على السفينة، وصلاحيتها محدودة وبتتجدد.',e:'GMDSS is the maritime radio/communications certificate, required for officers responsible for communications on board. It has a limited validity and is renewed.'},
+ {k:['ecdis','ايكديس'],a:'ECDIS هي شهادة الخرائط الإلكترونية. بقت مطلوبة لكل ضباط السطح على السفن الحديثة، وغالبًا صلاحيتها ٥ سنين حسب جهة الإصدار.',e:'ECDIS is the electronic chart display certificate, now required for deck officers on modern vessels. Validity is usually 5 years depending on the issuing authority.'},
+ {k:['طبية','medical','صحية'],a:'الشهادة الطبية للبحار بتثبت لياقتك الصحية للسفر. صلاحيتها غالبًا سنتين (سنة لو أقل من ١٨ سنة أو حسب الدولة). شركات كتير بترفض بحار بشهادة طبية منتهية.',e:'The seafarer medical certificate proves you are fit to sail. It is usually valid 2 years (1 year if under 18, or per the country). Many companies refuse a seafarer with an expired medical.'},
+ {k:['دفتر بحار','seaman','seamans book','seaman\u2019s book'],a:'دفتر البحار بيتصدر من جهة رسمية (السلطة البحرية في بلدك أو دولة العلم)، مش من شركة الشحن. ترايدنت بتساعد في الإجراءات وتنسيق الأوراق، لكن الإصدار نفسه من الجهة الرسمية.',e:"A Seaman's Book is issued by an official authority (your national maritime authority or the flag state), not by a shipping company. Trident helps with the paperwork and coordination, but the book itself is issued by the authority."},
+ {k:['جواز','passport'],a:'جواز السفر لازم يكون ساري ٦ شهور على الأقل قبل السفر، واسمك فيه لازم يطابق الاسم في دفتر البحار وشهادات الكفاءة بالحرف.',e:'Your passport should have at least 6 months validity before travel, and the name must match your seaman\u2019s book and certificates exactly.'},
+ {k:['رتب','رتبة','rank','ranks'],a:'الرتب البحرية الأساسية: ربان (Master)، ضابط أول (Chief Officer)، ضابط ثاني وثالث، مهندس أول وثاني وثالث ورابع، كهربائي سفن (ETO)، بوسن، بحار ماهر (AB)، بحار عادي (OS)، أويلر، موتورمان، طباخ، ستيورد، وطلبة بحريين. كل رتبة ليها شهادات وساعات بحرية مختلفة.',e:'Main ranks: Master, Chief Officer, Second and Third Officer, Chief/Second/Third/Fourth Engineer, ETO, Bosun, AB, OS, Oiler, Motorman, Cook, Steward, and cadets. Each rank has its own certificates and sea service requirements.'},
+ {k:['ضابط أول','chief officer','ترقية'],a:'الترقية لضابط أول بتحتاج عادة ساعات بحرية كضابط ثاني (مش أقل من ١٢ شهر حسب الدولة) + شهادات سارية + امتحان الكفاءة. الأرقام بتختلف من سلطة بحرية لتانية، فالأفضل تراجع سلطتك البحرية.',e:'Promotion to Chief Officer usually needs sea service as Second Officer (commonly 12 months, varies by country), valid certificates and the competency exam. Numbers differ by authority, so check with yours.'},
+ {k:['أوراق','مستندات','documents','papers'],a:'أوراق الشغل على سفينة عادة: جواز سفر ساري، دفتر بحار، شهادة كفاءة ومسؤوليات، تدريب أساسي، شهادة طبية، تطعيمات (حمى صفراء لو مطلوبة)، وتأشيرة لو الوجهة محتاجة. ارفع كل ده في «ملفي» عشان ملفك يبقى جاهز.',e:'Documents to sail usually include: valid passport, seaman\u2019s book, COC and COP, basic safety training, medical certificate, vaccinations (yellow fever where required), and a visa if the destination needs one. Upload them in Profile so your file is ready.'},
+ {k:['تصريح','خطاب','permit','letter'],a:'ترايدنت بتطلع خطابات التعيين والتصاريح اللازمة للشغل الفعلي عن طريقها، وبتساعد في أوراق البحار. مفيش مقابل مادي على مجرد الخطاب، والخطاب بيتطلب لوظيفة حقيقية.',e:'Trident issues appointment letters and the permits needed for real employment through the company, and helps with seafarer documents. There is no fee for the letter itself; it is issued for a real job.'},
+ {k:['تسجيل','أسجل','اسجل','register','sign up'],a:'التسجيل بيبدأ بالاسم ورقم الواتساب بس. بعد كده كمّل ملفك (الجنسية، الرتبة، رقم الجواز البحري، ودفتر البحار) وارفع أوراقك. لما ملفك يكتمل وتتراجع من ترايدنت، بتاخد علامة موثّق وتقدر تقدّم على الوظائف.',e:'Registration starts with just your name and WhatsApp number. Then complete your profile (nationality, rank, seafarer passport number, seaman\u2019s book) and upload your documents. Once complete and reviewed by Trident you get the verified badge and can apply for jobs.'},
+ {k:['وظيفة','وظائف','شغل','job','jobs','فرصة'],a:'الوظائف في تبويب «خدمات ← فرص وتصاريح». لازم ملفك يكون كامل ومتوثّق عشان تقدر تقدّم. لو ناقص حاجة، الأبلكيشن هيقولك الناقص بالظبط.',e:'Jobs are under Services → Jobs & permits. Your profile must be complete and verified before you can apply. If something is missing, the app tells you exactly what.'},
+ {k:['شحنة','شحن','shipment','freight','حاوية','container'],a:'من «خدمات ← حجز شحنة» اختار بحري أو بري أو جوي، واكتب من وإلى ونوع البضاعة والوزن والحجم. الطلب بيتسجل عندك، وتقدر تبعته لترايدنت على واتساب بضغطة.',e:'In Services → Book shipment, choose sea, land or air, then enter origin, destination, cargo, weight and volume. The request is saved and you can send it to Trident on WhatsApp in one tap.'},
+ {k:['fcl','lcl','حاوية كاملة'],a:'FCL يعني حاوية كاملة ليك، وLCL يعني شحنة مش كاملة بتتشارك مع شحنات تانية. LCL أوفر للكميات الصغيرة، وFCL أرخص للمتر لما الكمية تكبر.',e:'FCL is a full container for you; LCL is a part-load shared with other cargo. LCL is cheaper for small volumes, FCL is cheaper per cbm as volume grows.'},
+ {k:['incoterm','انكو','تسليم'],a:'Incoterms هي شروط التسليم اللي بتحدد مين بيدفع الشحن والتأمين والتخليص: FOB، CIF، EXW، DAP... راجع الشرط قبل توقيع أي عرض سعر.',e:'Incoterms (FOB, CIF, EXW, DAP...) define who pays freight, insurance and clearance. Always check the term before accepting a quote.'},
+ {k:['جوي','air','طيران'],a:'الشحن الجوي مناسب للبضائع الغالية أو المستعجلة. التسعير بالوزن الحجمي (الطول×العرض×الارتفاع ÷ ٦٠٠٠) أو الوزن الحقيقي، أيهم أكبر.',e:'Air freight suits high-value or urgent cargo. Pricing uses volumetric weight (L×W×H ÷ 6000) or actual weight, whichever is greater.'},
+ {k:['بري','truck','land'],a:'الشحن البري مناسب للدول المتصلة بطرق، وبيتحسب بالمتر أو بالطن حسب نوع التحميل. محتاج أوراق الترانزيت والتخليص في كل حدود.',e:'Land freight suits countries connected by road and is priced per cbm or per ton depending on the load. It needs transit and customs papers at each border.'},
+ {k:['بضاعة خطرة','dg','dangerous','خطرة'],a:'البضائع الخطرة (DG) لازم تتعلن وتتغلف وتتعلّم حسب كود IMDG، ومينفعش تتحجز كبضاعة عادية. لو عندك DG، اختار «نعم» في نموذج الحجز وهنراجعها.',e:'Dangerous goods must be declared, packed and labelled under the IMDG Code and cannot be booked as ordinary cargo. Mark Yes in the booking form and we will review it.'},
+ {k:['ترايدنت','الشركة','company','trident'],a:'ترايدنت منصة للبحارة: فرص عمل وتصاريح، حجز شحنات بحري وبري وجوي، شهادات وتنبيهات قبل الانتهاء، وملف بحار موثّق. الفريق بيراجع أوراقك وبيتواصل معاك على واتساب.',e:'TRIDENT is a seafarers platform: jobs and permits, sea/land/air shipment booking, certificates with expiry alerts, and a verified seafarer file. The team reviews your papers and contacts you on WhatsApp.'},
+ {k:['بياناتي','خصوصية','privacy','data'],a:'بياناتك وأوراقك محفوظة على تليفونك فقط جوه المتصفح، مش مرفوعة على أي سيرفر. عشان ترايدنت تستلم ملفك، اضغط «إرسال ملفي لترايدنت». لو مسحت بيانات المتصفح، البيانات تروح — فخد نسخة بالطباعة/PDF.',e:'Your data and documents are stored only on this phone in the browser, not uploaded to any server. To send your file to Trident use the Send button. Clearing browser data deletes it, so keep a PDF copy.'},
+ {k:['تنبيه','انذار','alert','expiry','انتهاء'],a:'الأبلكيشن بيحسب الأيام المتبقية لكل شهادة، وبيظهر تنبيه أحمر لو فاضل ٣٠ يوم أو أقل. وتقدر تنزّل تنبيه للتقويم (٣٠ يوم و٧ أيام قبل الانتهاء) عشان تليفونك ينبهك حتى لو الأبلكيشن مقفول.',e:'The app counts the days left on every certificate and shows a red alert at 30 days or less. You can also download a calendar alert (30 and 7 days before) so your phone notifies you even when the app is closed.'},
+ {k:['مواعيد','وقت','hours','open'],a:'للتواصل السريع: احجز ميعاد من «خدمات ← الشركة» أو ابعت رسالة واتساب. العنوان: سموحة، الإسكندرية.',e:'To reach us: book an appointment in Services → Company, or send a WhatsApp message. Address: Smouha, Alexandria.'}
+];
+function botAnswer(text){
+  var s=' '+String(text||'').toLowerCase()+' ';
+  var best=null, bestScore=0;
+  for(var i=0;i<KB.length;i++){
+    var sc=0, ks=KB[i].k;
+    for(var j=0;j<ks.length;j++){ if(s.indexOf(ks[j].toLowerCase())>=0) sc+= ks[j].length>3?2:1; }
+    if(sc>bestScore){ bestScore=sc; best=KB[i]; }
+  }
+  if(best && bestScore>=1) return S.lang==='en'?best.e:best.a;
+  return t('chatFallback');
+}
+function chatRender(){
+  var box=$('msgs'); if(!box) return;
+  var h='';
+  if(!S.chat.length){ h+='<div class="msg bot">'+esc(t('chatHello'))+'</div>'; }
+  for(var i=0;i<S.chat.length;i++){ h+='<div class="msg '+(S.chat[i].who==='me'?'me':'bot')+'">'+esc(S.chat[i].text)+'</div>'; }
+  box.innerHTML=h;
+  box.scrollTop=box.scrollHeight;
+  var chips=$('chips'); var ch=[];
+  if(S.lang==='en'){ ch=['What is a COC?','Which documents do I need?','How do I apply for a job?','Certificate expiring soon','Book a shipment','Trident services']; }
+  else { ch=['إيه هي شهادة الكفاءة؟','إيه الأوراق المطلوبة؟','إزاي أقدّم على وظيفة؟','شهادتي قربت تنتهي','عاوز أحجز شحنة','خدمات ترايدنت']; }
+  var out='';
+  for(var k=0;k<ch.length;k++){ out+='<button class="chip" type="button" data-chip="'+esc(ch[k])+'">'+esc(ch[k])+'</button>'; }
+  chips.innerHTML=out;
+}
+function chatSend(text){
+  var v=trim(text||$('chatInput').value); if(!v) return;
+  S.chat.push({who:'me',text:v});
+  var ans=botAnswer(v);
+  S.chat.push({who:'bot',text:ans});
+  if(S.chat.length>60) S.chat=S.chat.slice(-60);
+  LS.set('sst_chat',S.chat);
+  $('chatInput').value='';
+  chatRender();
+}
+function openChat(){ $('sheet').className='sheet open'; chatRender(); }
+function closeChat(){ $('sheet').className='sheet'; }
+</script>
+<script>
+/* ---------- verification, review queue, admin ---------- */
+function hash6(s){
+  var h=0, str=String(s||'');
+  for(var i=0;i<str.length;i++){ h=(h*31+str.charCodeAt(i))|0; }
+  h=Math.abs(h);
+  var code='';
+  var chars='0123456789ABCDEFGHJKLMNPQRSTUVWXYZ';
+  for(var k=0;k<6;k++){ code+=chars.charAt(h%34); h=Math.floor(h/34)+7; }
+  return code;
+}
+function approvalCode(p){ return 'SST-'+hash6((p.passportNo||'')+'|'+(p.name||'').replace(/\s+/g,'')); }
+function statusState(){ return (S.status&&S.status.state)||'unverified'; }
+function autoChecks(){
+  var p=S.profile, d=p.docs||{}, out=[];
+  var acctName=acct().name||'';
+  out.push({ok:!!(p.name&&acctName&&trim(p.name).toLowerCase()===trim(acctName).toLowerCase()),ar:'الاسم في الملف مطابق لاسم التسجيل',en:'Profile name matches registered name'});
+  out.push({ok:/^[A-Za-z0-9]{6,12}$/.test(String(p.passportNo||'')),ar:'رقم الجواز البحري شكله صحيح (٦-١٢ حرف/رقم بدون مسافات)',en:'Seafarer passport number looks valid (6-12 letters/digits)'});
+  out.push({ok:!!trim(p.seamanNo),ar:'رقم دفتر البحار موجود',en:'Seaman\u2019s book number present'});
+  out.push({ok:!!(d.passport&&d.passport.fileId),ar:'صورة جواز السفر مرفوعة',en:'Passport copy uploaded'});
+  out.push({ok:!!(d.seabook&&d.seabook.fileId),ar:'صورة دفتر البحار مرفوعة',en:'Seaman\u2019s book copy uploaded'});
+  out.push({ok:!!(d.selfie&&d.selfie.fileId),ar:'سيلفي للتحقق من الهوية موجود',en:'Identity selfie present'});
+  var officer=/ربان|ضابط|مهندس|master|officer|engineer|captain/i.test(String(p.rank||''));
+  var hasCoc=false;
+  for(var i=0;i<S.certs.length;i++){ if(String(S.certs[i].type).indexOf('كفاءة')>=0||/coc/i.test(S.certs[i].type)) hasCoc=true; }
+  if(d.coc&&d.coc.fileId) hasCoc=true;
+  out.push({ok:(!officer||hasCoc),ar:'شهادة الكفاءة موجودة للرتبة المعلنة',en:'COC present for the declared rank'});
+  var expired=0;
+  for(var j=0;j<S.certs.length;j++){ var dl=daysLeft(S.certs[j].expiry); if(dl!==null&&dl<0) expired++; }
+  out.push({ok:expired===0,ar:'مفيش شهادات منتهية',en:'No expired certificates'});
+  var age=null;
+  if(p.dob){ var b=parseISO(p.dob); if(b){ var n=new Date(); age=n.getUTCFullYear()-b.getUTCFullYear(); var m=n.getUTCMonth()-b.getUTCMonth(); if(m<0||(m===0&&n.getUTCDate()<b.getUTCDate())) age--; } }
+  out.push({ok:(age!==null&&age>=16&&age<=75),ar:'تاريخ الميلاد منطقي للعمل البحري',en:'Date of birth plausible for sea service'});
+  var digits=String(p.phone||acct().phone||'').replace(/[^0-9]/g,'');
+  out.push({ok:(digits.length>=8&&digits.length<=15),ar:'رقم الموبايل صحيح',en:'Phone number looks valid'});
+  return out;
+}
+function mismatchCount(){ var a=autoChecks(), n=0; for(var i=0;i<a.length;i++){ if(!a[i].ok) n++; } return n; }
+function submitReview(){
+  var miss=missingForJob(null);
+  if(miss.length){ alert((S.lang==='en'?'Complete these first:\n':'لازم تكمل دي الأول:\n')+miss.join('\n')); go('profile'); return; }
+  if(!(S.profile.docs&&S.profile.docs.selfie&&S.profile.docs.selfie.fileId)){
+    alert(S.lang==='en'?'Take an identity selfie first (Profile → Identity selfie). It is required so Trident can compare your face with your documents.':'لازم تاخد سيلفي للتحقق من الهوية الأول (ملفي ← سيلفي الهوية). مطلوب عشان ترايدنت تقارن وشك بأوراقك.');
+    go('profile'); return;
+  }
+  S.status={state:'pending',reason:'',at:todayISO(),code:''};
+  var sub={id:uid(),at:new Date().getTime(),name:S.profile.name,phone:S.profile.phone,rank:S.profile.rank,passportNo:S.profile.passportNo,seamanNo:S.profile.seamanNo,nationality:S.profile.nationality,dob:S.profile.dob,docs:S.profile.docs||{},checks:autoChecks(),state:'pending',reason:''};
+  S.submissions=S.submissions||[];
+  S.submissions.push(sub);
+  LS.set('sst_status',S.status); LS.set('sst_submissions',S.submissions); save();
+  render();
+  alert(S.lang==='en'?'Sent for review. Trident will review your papers and reply.':'تم الإرسال للمراجعة. ترايدنت هتراجع أوراقك وترد عليك.');
+}
+function verifyCode(code){
+  var want=approvalCode(S.profile);
+  if(trim(code).toUpperCase()===want){
+    S.status={state:'approved',reason:'',at:todayISO(),code:want};
+    LS.set('sst_status',S.status); render();
+    alert(S.lang==='en'?'Verified. You can now apply for jobs.':'تم التوثيق. تقدر تقدم على الوظائف دلوقتي.');
+  } else {
+    alert(S.lang==='en'?'This code does not match your file.':'الكود مش مطابق لملفك. راجع ترايدنت.');
+  }
+}
+/* admin */
+function adminUnlocked(){ return !!S.adminUnlocked; }
+function viewAdmin(){
+  var h='<div class="sec" style="margin-top:14px"><h2>'+esc(S.lang==='en'?'Review queue (admin)':'قائمة المراجعة (الإدارة)')+'</h2><a href="#" data-act="adminExit">'+esc(S.lang==='en'?'Exit':'خروج')+'</a></div>';
+  if(!S.adminPin){
+    h+='<div class="card"><h3>'+esc(S.lang==='en'?'Set an admin PIN':'حدد PIN للإدارة')+'</h3><div class="field"><input id="pinNew" type="tel" placeholder="4-6 digits"></div><button class="btn gold" type="button" data-act="pinSet">'+esc(t('saveBtn'))+'</button></div>';
+    return h;
+  }
+  if(!adminUnlocked()){
+    h+='<div class="card"><h3>'+esc(S.lang==='en'?'Admin PIN':'PIN الإدارة')+'</h3><div class="field"><input id="pinIn" type="tel" placeholder="PIN"></div><button class="btn gold" type="button" data-act="pinCheck">'+esc(S.lang==='en'?'Enter':'دخول')+'</button></div>';
+    return h;
+  }
+  var subs=S.submissions||[];
+  h+='<div class="note blue">'+esc(S.lang==='en'?'Compare what the seafarer typed with the uploaded documents, then approve or reject with a reason.':'قارن اللي البحار كتبه مع الأوراق المرفوعة، وبعدين وافق أو ارفض مع سبب.')+'</div>';
+  if(!subs.length){ h+='<div class="card empty">'+esc(S.lang==='en'?'No submissions yet.':'مفيش طلبات مراجعة لسه.')+'</div>'; }
+  for(var i=subs.length-1;i>=0;i--){
+    var s=subs[i], bad=0, ch=s.checks||[];
+    for(var k=0;k<ch.length;k++){ if(!ch[k].ok) bad++; }
+    h+='<div class="card"><div class="row"><div class="grow"><h3>'+esc(s.name||'—')+' <span class="pill '+(s.state==='approved'?'green':(s.state==='rejected'?'red':'amber'))+'">'+esc(s.state==='approved'?(S.lang==='en'?'approved':'موثّق'):(s.state==='rejected'?(S.lang==='en'?'rejected':'مرفوض'):(S.lang==='en'?'pending':'قيد المراجعة')))+'</span></h3><p>'+esc(s.rank||'')+' · '+esc(s.phone||'')+'</p></div></div>';
+    h+='<div class="hr"></div><table style="width:100%;font-size:12.5px;border-collapse:collapse">';
+    h+='<tr><td class="muted">'+esc(t('fName'))+'</td><td>'+esc(s.name||'—')+'</td></tr>';
+    h+='<tr><td class="muted">'+esc(t('fPassport'))+'</td><td><b>'+esc(s.passportNo||'—')+'</b></td></tr>';
+    h+='<tr><td class="muted">'+esc(t('fSeaman'))+'</td><td>'+esc(s.seamanNo||'—')+'</td></tr>';
+    h+='<tr><td class="muted">'+esc(t('fNat'))+'</td><td>'+esc(s.nationality||'—')+'</td></tr>';
+    h+='<tr><td class="muted">'+esc(t('fDob'))+'</td><td>'+esc(s.dob?fmtDate(s.dob):'—')+'</td></tr>';
+    h+='</table>';
+    h+='<div class="hr"></div><div class="muted" style="margin-bottom:6px">'+(S.lang==='en'?'Documents (tap to enlarge):':'الأوراق (اضغط للتكبير):')+'</div>';
+    h+='<div class="grid" style="margin:0 -4px">';
+    var keys=['selfie','passport','seabook','coc','medical'];
+    for(var j=0;j<keys.length;j++){
+      var rec=s.docs? s.docs[keys[j]]:null;
+      h+='<div style="width:50%;padding:0 4px;margin-bottom:8px"><div class="thumb" id="th_'+esc(s.id)+'_'+keys[j]+'" data-act="subFile" data-id="'+esc(s.id)+'" data-kind="'+keys[j]+'">'+esc(docLabel(keys[j]))+(rec?'':' ✕')+'</div></div>';
+    }
+    h+='</div>';
+    h+='<div class="hr"></div><div class="muted" style="margin-bottom:6px">'+(S.lang==='en'?'Automatic checks:':'فحص تلقائي:')+' '+(bad?('<b style="color:#b3261e">'+bad+'</b>'):'<b style="color:#12734a">OK</b>')+'</div>';
+    for(var m=0;m<ch.length;m++){ h+='<div style="font-size:12px;margin:2px 0;color:'+(ch[m].ok?'#12734a':'#b3261e')+'">'+(ch[m].ok?'✓':'✕')+' '+esc(S.lang==='en'?ch[m].en:ch[m].ar)+'</div>'; }
+    if(s.state==='pending'){
+      h+='<div class="field" style="margin-top:10px"><input id="rej_'+esc(s.id)+'" type="text" placeholder="'+(S.lang==='en'?'Rejection reason':'سبب الرفض')+'"></div>';
+      h+='<button class="btn gold sm" type="button" data-act="subApprove" data-id="'+esc(s.id)+'">'+esc(S.lang==='en'?'Approve':'موافقة')+'</button> ';
+      h+='<button class="btn danger sm" type="button" data-act="subReject" data-id="'+esc(s.id)+'">'+esc(S.lang==='en'?'Reject':'رفض')+'</button>';
+    } else if(s.state==='approved'){
+      h+='<div class="note" style="margin-top:8px">'+(S.lang==='en'?'Verification code to give the seafarer: ':'كود التوثيق اللي تديه للبحار: ')+'<b>'+esc(approvalCode(s))+'</b></div>';
+    } else if(s.state==='rejected'){
+      h+='<div class="note" style="margin-top:8px;background:#fde9e7;border-color:#f3d0cb;color:#b3261e">'+esc(s.reason||'')+'</div>';
+    }
+    h+='</div>';
+  }
+  return h;
+}
+function subApprove(id){
+  var subs=S.submissions||[];
+  for(var i=0;i<subs.length;i++){ if(subs[i].id===id){ subs[i].state='approved'; subs[i].code=approvalCode(subs[i]); } }
+  LS.set('sst_submissions',subs);
+  if(S.profile.passportNo===subs[0].passportNo){ /* keep local status in sync when same person */ }
+  render();
+}
+function subReject(id){
+  var subs=S.submissions||[]; var r=$('rej_'+id);
+  var reason=r?r.value:'';
+  for(var i=0;i<subs.length;i++){ if(subs[i].id===id){ subs[i].state='rejected'; subs[i].reason=reason; } }
+  LS.set('sst_submissions',subs); render();
+}
+</script>
+
+<script>
+function hydrateAdminThumbs(){
+  var subs=S.submissions||[];
+  for(var i=0;i<subs.length;i++){
+    var s=subs[i], d=s.docs||{};
+    for(var k in d){ if(!d.hasOwnProperty(k)) continue;
+      (function(sid,kind,rec){
+        var el=document.getElementById('th_'+sid+'_'+kind);
+        if(!el||!rec||!rec.fileId) return;
+        getFile(rec.fileId,function(f){ if(f&&f.data){ el.innerHTML='<img src="'+f.data+'" alt="">'; } });
+      })(s.id,k,d[k]);
+    }
+  }
+}
+</script>
+<script>
+/* ---------- work permit requests (record only, handed over in person) ---------- */
+function permitRequest(){
+  var d=S.profile.docs||{}, miss=[];
+  if(!(d.selfie&&d.selfie.fileId)) miss.push(docLabel('selfie'));
+  if(!(d.passport&&d.passport.fileId)) miss.push(docLabel('passport'));
+  if(!trim(S.profile.passportNo)) miss.push(t('fPassport'));
+  if(!trim(S.profile.name)) miss.push(t('fName'));
+  if(miss.length){
+    alert((S.lang==='en'?'To request a permit we need:\n':'عشان تطلب تصريح محتاجين:\n')+miss.join('\n'));
+    go('profile'); return;
+  }
+  S.permits=S.permits||[];
+  S.permits.push({id:uid(),date:todayISO(),name:S.profile.name,rank:S.profile.rank,passportNo:S.profile.passportNo,
+    photo:d.selfie,passport:d.passport,state:'pending'});
+  LS.set('sst_permits',S.permits);
+  render();
+  alert(S.lang==='en'?'Permit request recorded. Trident will prepare it and hand it to you in person.':'تم تسجيل طلب التصريح. ترايدنت هتجهزه وتسلمه لك باليد.');
+}
+function permitList(){
+  var h='', list=S.permits||[];
+  if(!list.length) return '';
+  h+='<div class="card"><h3>'+(S.lang==='en'?'My permit requests':'طلبات التصاريح')+'</h3><ul class="list">';
+  for(var i=list.length-1;i>=0;i--){
+    var r=list[i];
+    h+='<li><div class="row"><div class="grow"><b style="font-size:13.5px">'+esc(r.name||'')+'</b><div class="muted">'+esc(r.rank||'')+' · '+esc(fmtDate(r.date))+'</div></div>';
+    h+='<span class="pill '+(r.state==='done'?'green':(r.state==='rejected'?'red':'amber'))+'">'+esc(r.state==='done'?(S.lang==='en'?'Delivered':'تم التسليم'):(r.state==='rejected'?(S.lang==='en'?'Rejected':'مرفوض'):(S.lang==='en'?'Pending':'قيد التجهيز')))+'</span></div>';
+    h+='<div style="margin-top:6px"><button class="btn ghost sm" type="button" data-act="subFile" data-id="'+esc(r.id)+'" data-kind="permit">'+esc(S.lang==='en'?'View photo & passport':'صورة الجواز والصور')+'</button></div></li>';
+  }
+  h+='</ul></div>';
+  return h;
+}
+function permitFile(id,kind){
+  var list=S.permits||[];
+  for(var i=0;i<list.length;i++){
+    if(list[i].id===id){
+      var rec=(kind==='permit')?list[i].passport:(kind==='photo'?list[i].photo:null);
+      if(!rec||!rec.fileId){ alert('—'); return; }
+      getFile(rec.fileId,function(f){ if(f&&f.data){ var w=window.open(); if(w){ w.document.write('<title>'+esc(f.name||'')+'</title><img src="'+f.data+'" style="max-width:100%">'); } } });
+      return;
+    }
+  }
+}
+</script>
+<script>
+/* ---------- welcome (light registration: name + phone) ---------- */
+function viewWelcome(){
+  var h='<div class="card" style="margin-top:18px;text-align:center">';
+  h+='<div style="color:#b8862f;margin-bottom:6px">'+ic('ship',44)+'</div>';
+  h+='<h3 style="font-size:17px">'+esc(S.lang==='en'?'Welcome aboard':'أهلاً بيك على ترايدنت')+'</h3>';
+  h+='<p>'+esc(S.lang==='en'?'Register with your name and WhatsApp number to start. You can complete your file and upload documents later.':'سجّل باسمك ورقم الواتساب بس للبداية. تقدر تكمل ملفك وترفع أوراقك بعدين.')+'</p>';
+  h+='</div>';
+  h+='<div class="card">';
+  h+='<div class="field"><label>'+esc(t('fName'))+'</label><input id="wcName" type="text" autocomplete="name"></div>';
+  h+='<div class="field"><label>'+esc(t('fPhone'))+'</label><input id="wcPhone" type="tel" autocomplete="tel" placeholder="+20 10 0000 0000"></div>';
+  h+='<button class="btn gold" type="button" data-act="register">'+esc(S.lang==='en'?'Create account':'إنشاء الحساب')+'</button>';
+  h+='<div class="hint">'+esc(S.lang==='en'?'Your number is only used by Trident to contact you.':'رقمك بيستخدم للتواصل من ترايدنت بس.')+'</div>';
+  h+='</div>';
+  h+='<div class="card"><div class="row"><div style="color:#0d5f86;margin-left:10px">'+ic('lock',20)+'</div><div class="grow muted">'+esc(t('dataNote'))+'</div></div></div>';
+  return h;
+}
+function doRegister(){
+  var n=$('wcName')?trim($('wcName').value):'', p=$('wcPhone')?trim($('wcPhone').value):'';
+  if(!n||!p){ alert(S.lang==='en'?'Enter your name and phone number.':'اكتب اسمك ورقم الموبايل.'); return; }
+  S.account={name:n,phone:p,at:todayISO()};
+  S.profile.name=S.profile.name||n; S.profile.phone=S.profile.phone||p;
+  LS.set('sst_account',S.account); save();
+  go('home');
+}
+
+/* ---------- bindings ---------- */
+function bindPage(){
+  var el=$('main'); if(!el) return;
+  var i, nodes;
+  nodes=el.querySelectorAll('[data-go]');
+  for(i=0;i<nodes.length;i++){ (function(n){ on(n,'click',function(e){ if(e&&e.preventDefault) e.preventDefault(); go(n.getAttribute('data-go')); }); })(nodes[i]); }
+  nodes=el.querySelectorAll('[data-tab]');
+  for(i=0;i<nodes.length;i++){ (function(n){ on(n,'click',function(){ S.svcTab=n.getAttribute('data-tab'); render(); }); })(nodes[i]); }
+  nodes=el.querySelectorAll('[data-mode]');
+  for(i=0;i<nodes.length;i++){ (function(n){ on(n,'click',function(){ S.shipMode=n.getAttribute('data-mode'); render(); }); })(nodes[i]); }
+  nodes=el.querySelectorAll('[data-doc]');
+  for(i=0;i<nodes.length;i++){ (function(n){ on(n,'change',function(){ saveDoc(n.getAttribute('data-doc'),n); }); })(nodes[i]); }
+  nodes=el.querySelectorAll('[data-act]');
+  for(i=0;i<nodes.length;i++){ (function(n){ on(n,'click',function(e){ if(e&&e.preventDefault) e.preventDefault(); act(n.getAttribute('data-act'),n); }); })(nodes[i]); }
+}
+function saveDoc(kind,inp){
+  readFileInput(inp,function(rec){
+    if(!rec) return;
+    S.profile.docs=S.profile.docs||{};
+    var old=S.profile.docs[kind];
+    if(old&&old.fileId) delFile(old.fileId);
+    putFile(rec,function(id){
+      S.profile.docs[kind]={fileId:rec.id,name:rec.name,type:rec.type,at:todayISO()};
+      save(); render();
+    });
+  });
+}
+function openRec(id,kind){
+  var rec=null;
+  if(kind){ rec=(S.profile.docs||{})[kind]; }
+  else { for(var i=0;i<S.certs.length;i++){ if(S.certs[i].id===id) rec={fileId:S.certs[i].fileId,name:S.certs[i].fileName}; } }
+  if(!rec||!rec.fileId){ alert(S.lang==='en'?'No file attached.':'مفيش ملف مرفق.'); return; }
+  getFile(rec.fileId,function(f){
+    if(!f||!f.data){ alert(S.lang==='en'?'File not found on this device.':'الملف مش موجود على الجهاز.'); return; }
+    var w=window.open(); if(w){ w.document.write('<title>'+esc(f.name||'file')+'</title><img src="'+f.data+'" style="max-width:100%">'); }
+    else { var a=document.createElement('a'); a.href=f.data; a.target='_blank'; a.click(); }
+  });
+}
+function act(a,n){
+  var id=n?n.getAttribute('data-id'):'';
+  if(a==='register'){ doRegister(); }
+  else if(a==='toggleCert'){ S.addingCert=!S.addingCert; render(); }
+  else if(a==='certSave'){ certSave(); }
+  else if(a==='certFile'){ openRec(id,null); }
+  else if(a==='certIcs'){ var c=findCert(id); if(c){ downloadText('trident-cert-'+id+'.ics','text/calendar',icsFor(c)); } }
+  else if(a==='certShare'){ var c2=findCert(id); if(c2){ window.open(waLink(certText(c2)),'_blank'); } }
+  else if(a==='certDel'){ if(confirm(S.lang==='en'?'Delete this certificate?':'تحذف الشهادة دي؟')){ for(var i=0;i<S.certs.length;i++){ if(S.certs[i].id===id){ if(S.certs[i].fileId) delFile(S.certs[i].fileId); S.certs.splice(i,1); break; } } save(); render(); } }
+  else if(a==='profileSave'){ profileSave(); }
+  else if(a==='profilePrint'){ window.print(); }
+  else if(a==='profileWA'){ window.open(waLink(profileText()),'_blank'); }
+  else if(a==='clearAll'){ if(confirm(t('confirmClear'))){ LS.del('sst_profile'); LS.del('sst_account'); LS.del('sst_certs'); LS.del('sst_requests'); LS.del('sst_jobapps'); LS.del('sst_status'); LS.del('sst_submissions'); LS.del('sst_chat'); location.reload(); } }
+  else if(a==='shipSubmit'){ shipSubmit(); }
+  else if(a==='reqShare'){ var r=findReq(id); if(r) window.open(waLink(shipText(r)),'_blank'); }
+  else if(a==='apply'){ applyJob(id); }
+  else if(a==='permit'){ permitRequest(); }
+  else if(a==='waCompany'){ window.open(waLink((S.lang==='en'?'Hello Trident, I would like to ask about: ':'مرحبًا ترايدنت، عايز أستفسر عن: ')),'_blank'); }
+  else if(a==='submitReview'){ submitReview(); }
+  else if(a==='verifyCode'){ var v=$('vcInput')?$('vcInput').value:''; verifyCode(v); }
+  else if(a==='adminOpen'){ S.adminView=true; render(); }
+  else if(a==='adminExit'){ S.adminView=false; render(); }
+  else if(a==='pinSet'){ var p=$('pinNew')?trim($('pinNew').value):''; if(p.length<4){ alert(S.lang==='en'?'At least 4 digits.':'٤ أرقام على الأقل.'); return; } S.adminPin=p; LS.set('sst_adminpin',p); S.adminUnlocked=true; render(); }
+  else if(a==='pinCheck'){ var v2=$('pinIn')?trim($('pinIn').value):''; if(v2===S.adminPin){ S.adminUnlocked=true; render(); } else { alert(S.lang==='en'?'Wrong PIN.':'PIN غلط.'); } }
+  else if(a==='subApprove'){ subApprove(id); }
+  else if(a==='subReject'){ subReject(id); }
+  else if(a==='subFile'){ var kd=n.getAttribute('data-kind'); if(kd==='permit'){ permitFile(id,'permit'); } else { subOpen(id,kd); } }
+}
+function findCert(id){ for(var i=0;i<S.certs.length;i++){ if(S.certs[i].id===id) return S.certs[i]; } return null; }
+function findReq(id){ for(var i=0;i<(S.requests||[]).length;i++){ if(S.requests[i].id===id) return S.requests[i]; } return null; }
+function subOpen(id,kind){
+  var subs=S.submissions||[];
+  for(var i=0;i<subs.length;i++){
+    if(subs[i].id===id){
+      var rec=subs[i].docs?subs[i].docs[kind]:null;
+      if(!rec||!rec.fileId){ alert(S.lang==='en'?'No file uploaded for this item.':'مفيش ملف مرفوع للبند ده.'); return; }
+      getFile(rec.fileId,function(f){ if(f&&f.data){ var w=window.open(); if(w){ w.document.write('<title>'+esc(f.name||'')+'</title><img src="'+f.data+'" style="max-width:100%">'); } } });
+      return;
+    }
+  }
+}
+function certSave(){
+  var type=$('cfType')?$('cfType').value:'';
+  var exp=$('cfExpiry')?$('cfExpiry').value:'';
+  if(!exp){ alert(S.lang==='en'?'Enter the expiry date.':'اكتب تاريخ الانتهاء.'); return; }
+  var c={id:uid(),type:type,name:$('cfName')?trim($('cfName').value):'',no:$('cfNo')?trim($('cfNo').value):'',issuer:$('cfIssuer')?trim($('cfIssuer').value):'',issue:$('cfIssue')?$('cfIssue').value:'',expiry:exp,fileId:'',fileName:''};
+  var inp=$('cfFile');
+  var finish=function(){ S.certs.push(c); S.addingCert=false; save(); render(); };
+  if(inp&&inp.files&&inp.files[0]){
+    readFileInput(inp,function(rec){
+      if(rec){ putFile(rec,function(){ c.fileId=rec.id; c.fileName=rec.name; finish(); }); } else finish();
+    });
+  } else finish();
+}
+function profileSave(){
+  var g=function(id){ var e=$(id); return e?trim(e.value):''; };
+  var p=S.profile;
+  p.name=g('pfName'); p.phone=g('pfPhone'); p.nationality=g('pfNat'); p.dob=g('pfDob');
+  p.passportNo=g('pfPassport'); p.seamanNo=g('pfSeaman'); p.address=g('pfAddr'); p.emergency=g('pfEmergency');
+  p.rank=g('pfRank'); p.experience=g('pfExp'); p.vessels=g('pfVessels'); p.availableFrom=g('pfAvail');
+  if(!S.account.name&&p.name){ S.account.name=p.name; LS.set('sst_account',S.account); }
+  if(!S.account.phone&&p.phone){ S.account.phone=p.phone; LS.set('sst_account',S.account); }
+  save(); render();
+  alert(t('profileSaved'));
+}
+function shipSubmit(){
+  var g=function(id){ var e=$(id); return e?trim(e.value):''; };
+  var from=g('shFrom'), to=g('shTo'), cargo=g('shCargo');
+  if(!from||!to||!cargo){ alert(S.lang==='en'?'Enter origin, destination and cargo type.':'اكتب من وإلى ونوع البضاعة.'); return; }
+  var modeLabels={sea:t('modeSea'),land:t('modeLand'),air:t('modeAir')};
+  var r={id:uid(),date:todayISO(),mode:S.shipMode||'sea',modeLabel:modeLabels[S.shipMode||'sea'],from:from,to:to,cargo:cargo,
+    weight:g('shWeight'),volume:g('shVolume'),container:g('shContainer'),dg:g('shDG')||'no',ready:g('shReady'),notes:g('shNotes'),
+    name:g('shName'),phone:g('shPhone')};
+  S.requests=S.requests||[]; S.requests.push(r); save();
+  render();
+  window.open(waLink(shipText(r)),'_blank');
+}
+function applyJob(id){
+  var job=null;
+  for(var i=0;i<JOBS.length;i++){ if(JOBS[i].id===id) job=JOBS[i]; }
+  if(!job) return;
+  var miss=missingForJob(job);
+  if(miss.length){
+    alert((S.lang==='en'?'To apply, complete these first:\n':'عشان تقدم، لازم تكمل دي الأول:\n')+miss.join('\n'));
+    go('profile'); return;
+  }
+  if(statusState()!=='approved'){
+    alert(S.lang==='en'?'Your papers must be reviewed and approved by Trident before you can apply. Submit them from your profile.':'أوراقك لازم تتراجع وتتوافق من ترايدنت قبل ما تقدم. ابعت ملفك للمراجعة من صفحة ملفي.');
+    go('profile'); return;
+  }
+  var app={id:uid(),date:todayISO(),rank:L(job.rank),vessel:L(job.vessel)};
+  S.jobapps=S.jobapps||[]; S.jobapps.push(app); LS.set('sst_jobapps',S.jobapps);
+  var txt=(S.lang==='en'?'Job application — Trident':'طلب توظيف — ترايدنت')+'\n'+L(job.rank)+' · '+L(job.vessel)+'\n\n'+profileText();
+  render();
+  window.open(waLink(txt),'_blank');
+}
+
+/* ---------- boot ---------- */
+function boot(){
+  S.account=LS.get('sst_account',{});
+  S.status=LS.get('sst_status',{state:'unverified'});
+  S.submissions=LS.get('sst_submissions',[]);
+  S.jobapps=LS.get('sst_jobapps',[]);
+  S.adminPin=LS.get('sst_adminpin','');
+  S.permits=LS.get('sst_permits',[]);
+  if(!S.lang){ S.lang=(String(navigator.language||'ar').toLowerCase().indexOf('ar')===0)?'ar':'en'; }
+  if(!isRegistered()) S.page='welcome';
+  try{ render(); }catch(e){}
+  initFiles(function(){ try{ render(); }catch(e){} });
+}
+var _render=render;
+render=function(){
+  if(S.adminView){ renderShell(); $('main').innerHTML=viewAdmin(); bindPage(); hydrateAdminThumbs(); return; }
+  if(S.page==='welcome'){ renderShell(); $('main').innerHTML=viewWelcome(); bindPage(); return; }
+  _render();
+  if(S.page==='news'){ loadSea(); loadNews(); }
+};
+on($('langBtn'),'click',function(){ S.lang=(S.lang==='ar'?'en':'ar'); LS.set('sst_lang',S.lang); render(); });
+on($('fab'),'click',openChat);
+on($('chatClose'),'click',closeChat);
+on($('chatSend'),'click',function(){ chatSend(); });
+on($('chatInput'),'keydown',function(e){ if(e.keyCode===13){ chatSend(); } });
+document.addEventListener('click',function(e){
+  var el=e.target||e.srcElement;
+  while(el&&el!==document){
+    if(el.getAttribute&&el.getAttribute('data-chip')){ chatSend(el.getAttribute('data-chip')); return; }
+    el=el.parentNode;
+  }
+},false);
+boot();
+</script>
+</body>
+</html>
